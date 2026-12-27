@@ -153,7 +153,6 @@
           <th>Past (Kanji)</th>
           <th>Past (Kana)</th>
           <th>Future (Kanji)</th>
-          <th>Future (Kana)</th>
           <th>Actions</th>
         </tr>
       `;
@@ -170,7 +169,7 @@
     }
 
     if (words.length === 0) {
-      const colSpan = state.mode === "forward" ? 11 : 5;
+      const colSpan = state.mode === "forward" ? 10 : 5;
       tableBody.innerHTML = `
         <tr>
           <td colspan="${colSpan}" class="empty-state">
@@ -213,7 +212,6 @@
               ${renderInputCell(word.id, "pastKanji", word.pastKanji, "Kanji...", false)}
               ${renderInputCell(word.id, "pastKana", word.pastKana, "Kana...", true)}
               ${renderInputCell(word.id, "futureKanji", word.futureKanji, "Kanji...", false)}
-              ${renderInputCell(word.id, "futureKana", word.futureKana, "Kana...", true)}
               <td>
                 <div class="row-actions">
                   <button class="icon-btn" data-action="speak" data-text="${word.presentKanji}" title="Listen">🔊</button>
