@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nihongo Table — Japanese Learning (N5–N2)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge">日本語</span>
+        <div>
+          <h1>Nihongo Practice Table</h1>
+          <p class="subtitle">Hindi &amp; English ↔ Japanese (Kanji &amp; Kana) · Present, Past &amp; Future</p>
+        </div>
+      </div>
+
+      <div class="mode-switch" role="group" aria-label="Practice Mode">
+        <button id="mode-forward" class="mode-btn active" data-mode="forward">
+          Hindi/English → Japanese
+        </button>
+        <button id="mode-reverse" class="mode-btn" data-mode="reverse">
+          Japanese → Hindi/English
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 4 JLPT Level Tabs -->
+    <nav class="level-tabs" role="tablist" aria-label="JLPT Levels">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-level="N5">
+        <span class="tab-title">JLPT N5</span>
+        <span class="tab-sub">Beginner</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-level="N4">
+        <span class="tab-title">JLPT N4</span>
+        <span class="tab-sub">Elementary</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-level="N3">
+        <span class="tab-title">JLPT N3</span>
+        <span class="tab-sub">Intermediate</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-level="N2">
+        <span class="tab-title">JLPT N2</span>
+        <span class="tab-sub">Upper-Int.</span>
+      </button>
+    </nav>
+
+    <!-- Grammar Tip Banner -->
+    <div class="info-banner">
+      <strong>Grammar Tip:</strong> In Japanese, <em>Present</em> and <em>Future</em> use the same <strong>Non-Past</strong> form. Here, the <strong>Future</strong> column practices using a time word like <code>明日</code> (あした, tomorrow) + Non-Past form for verbs and adjectives, and <code>〜になります</code> (will become) for nouns. Words with no tense show “—”. In reverse mode, type the Hindi meaning in Hinglish (like <code>khana</code>) and it becomes <code>खाना</code>; search also understands Hinglish.
+    </div>
+
+    <!-- Controls & Filters -->
+    <section class="controls-bar">
+      <div class="controls-left">
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Search Hindi, English, Kanji, or Kana..."
+          aria-label="Search words"
+        />
+
+        <select id="pos-filter" class="select-input" aria-label="Filter by part of speech">
+          <option value="all">All Parts of Speech</option>
+          <option value="Verb">Verb</option>
+          <option value="Noun">Noun</option>
+          <option value="Pronoun">Pronoun</option>
+          <option value="い-Adjective">い-Adjective</option>
+          <option value="な-Adjective">な-Adjective</option>
+          <option value="Adverb">Adverb</option>
+          <option value="Number">Number</option>
+          <option value="Adnominal">Adnominal (この, その...)</option>
+          <option value="Conjunction / Particle">Conjunction / Particle</option>
+          <option value="Expression">Expression</option>
+          <option value="Prefix / Suffix">Prefix / Suffix</option>
+        </select>
+
+        <label class="toggle-label" title="Automatically convert Romaji to Hiragana in Kana boxes, and Hinglish (khana) to Devanagari in the Hindi box">
+          <input type="checkbox" id="romaji-toggle" checked />
+          <span>Roman → ひらがな / देवनागरी</span>
+        </label>
+      </div>
+
+      <div class="controls-right">
+        <div class="score-pill" id="score-display">Score: 0 / 0</div>
+        <button id="reveal-all-btn" class="btn btn-secondary">Reveal All</button>
+        <button id="reset-all-btn" class="btn btn-ghost">Reset</button>
+      </div>
+    </section>
+
+    <!-- Practice Table -->
+    <section class="table-card">
+      <div class="table-scroll">
+        <table class="practice-table" id="practice-table">
+          <thead id="table-head"></thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+      <div class="pagination-bar" id="pagination-bar">
+        <span id="pagination-info" class="pagination-info"></span>
+        <div class="pagination-controls">
+          <button id="prev-page-btn" class="btn btn-secondary">← Previous</button>
+          <button id="next-page-btn" class="btn btn-secondary">Next →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container">
+      <p>Tip: Click the <strong>🔊</strong> button on any row to hear Japanese pronunciation. Your progress is saved locally in your browser.</p>
+      <p>Word lists: <a href="https://github.com/jamsinclair/open-anki-jlpt-decks">open-anki-jlpt-decks</a> (from tanos.co.uk). Parts of speech: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a>, EDRDG. Word order (most used first): <a href="https://github.com/naist-nlp/tubelex">TUBELEX</a> YouTube speech frequencies.</p>
+    </div>
+  </footer>
+
+  <script src="romaji.js?v=9"></script>
+  <script src="hindi.js?v=9"></script>
+  <script src="data.js?v=9"></script>
+  <script src="data-n5.js?v=9"></script>
+  <script src="data-n4.js?v=9"></script>
+  <script src="data-n3.js?v=9"></script>
+  <script src="data-n2.js?v=9"></script>
+  <script src="app.js?v=11"></script>
+</body>
+</html>

@@ -1,0 +1,6439 @@
+[
+ {
+  "id": "n4-1",
+  "e": "踏む",
+  "k": "ふむ",
+  "m": "to step on, to tread on",
+  "pos": [
+   "v5m",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-2",
+  "e": "～区",
+  "k": "～く",
+  "m": "~ district, ~ ward, ~ borough",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-3",
+  "e": "すっと",
+  "k": "すっと",
+  "m": "straight, quickly",
+  "pos": [
+   "adv",
+   "vs"
+  ]
+ },
+ {
+  "id": "n4-4",
+  "e": "盗む",
+  "k": "ぬすむ",
+  "m": "to steal; to rob",
+  "pos": [
+   "v5m",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-5",
+  "e": "大抵",
+  "k": "たいてい",
+  "m": "generally, usually",
+  "pos": [
+   "adj-na",
+   "adv",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-6",
+  "e": "とうとう",
+  "k": "とうとう",
+  "m": "finally, at last",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-7",
+  "e": "ガソリン",
+  "k": "ガソリン",
+  "m": "gasoline, petrol",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-8",
+  "e": "鳴る",
+  "k": "なる",
+  "m": "to sound, to ring (v.i.)",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-9",
+  "e": "しっかり",
+  "k": "しっかり",
+  "m": "firmly, steady",
+  "pos": [
+   "adv",
+   "adv-to",
+   "vs"
+  ]
+ },
+ {
+  "id": "n4-10",
+  "e": "生きる",
+  "k": "いきる",
+  "m": "to live",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-11",
+  "e": "苦い",
+  "k": "にがい",
+  "m": "bitter",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-12",
+  "e": "沸く",
+  "k": "わく",
+  "m": "to boil, to grow hot",
+  "pos": [
+   "v5k",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-13",
+  "e": "意見",
+  "k": "いけん",
+  "m": "opinion, view, idea",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-14",
+  "e": "やはり; やっぱり",
+  "k": "やはり; やっぱり",
+  "m": "as I thought, absolutely",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-15",
+  "e": "漫画",
+  "k": "まんが",
+  "m": "comic (book), cartoon",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-16",
+  "e": "ステレオ",
+  "k": "ステレオ",
+  "m": "stereo",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-17",
+  "e": "医学",
+  "k": "いがく",
+  "m": "medical science",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-18",
+  "e": "テキスト",
+  "k": "テキスト",
+  "m": "text; text book",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-19",
+  "e": "～月",
+  "k": "～つき",
+  "m": "month",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-20",
+  "e": "折る",
+  "k": "おる",
+  "m": "to snap, to break; to bend",
+  "pos": [
+   "v5r",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-21",
+  "e": "～会",
+  "k": "～かい",
+  "m": "~ meeting",
+  "pos": [
+   "n",
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-22",
+  "e": "うかがう",
+  "k": "うかがう",
+  "m": "to ask",
+  "pos": [
+   "v5u",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-23",
+  "e": "聞こえる",
+  "k": "きこえる",
+  "m": "to be heard, to be audible",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-24",
+  "e": "僕",
+  "k": "ぼく",
+  "m": "I (used by men towards those of equal or lower status)",
+  "pos": [
+   "pn"
+  ]
+ },
+ {
+  "id": "n4-25",
+  "e": "必ず",
+  "k": "かならず",
+  "m": "surely, certainly",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-26",
+  "e": "壊す",
+  "k": "こわす",
+  "m": "to break, to break down",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-27",
+  "e": "怒る",
+  "k": "おこる",
+  "m": "to get angry; to scold angrily",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-28",
+  "e": "床屋",
+  "k": "とこや",
+  "m": "barber's (shop)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-29",
+  "e": "オートバイ",
+  "k": "オートバイ",
+  "m": "motorcycle (lit: auto-bi(ke))",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-30",
+  "e": "運動",
+  "k": "うんどうする",
+  "m": "exercise",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-31",
+  "e": "止む",
+  "k": "やむ",
+  "m": "to cease, to stop",
+  "pos": [
+   "v5m",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-32",
+  "e": "もし",
+  "k": "もし",
+  "m": "if",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-33",
+  "e": "表",
+  "k": "おもて",
+  "m": "surface; front; outside",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-34",
+  "e": "大学生",
+  "k": "だいがくせい",
+  "m": "college student, university student",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-35",
+  "e": "運転手",
+  "k": "うんてんしゅ",
+  "m": "driver (by occupation)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-36",
+  "e": "予習",
+  "k": "よしゅう",
+  "m": "preparation of lessons (for class)",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-37",
+  "e": "心配",
+  "k": "しんぱいする",
+  "m": "worry, concern",
+  "pos": [
+   "n",
+   "vs",
+   "vt",
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-38",
+  "e": "別",
+  "k": "べつ",
+  "m": "distinction, different",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-39",
+  "e": "非常に",
+  "k": "ひじょうに",
+  "m": "extremely; very",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-40",
+  "e": "お宅",
+  "k": "おたく",
+  "m": "(someone else's) house; home -- polite word for 家 (いえ) --",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-41",
+  "e": "柔らかい",
+  "k": "やわらかい",
+  "m": "soft (in reference to texture), tender",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-42",
+  "e": "拾う",
+  "k": "ひろう",
+  "m": "to pick up (something), to find",
+  "pos": [
+   "v5u",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-43",
+  "e": "～ございます",
+  "k": "～ございます",
+  "m": "to be (polite), to exist",
+  "pos": [
+   "exp"
+  ]
+ },
+ {
+  "id": "n4-44",
+  "e": "気",
+  "k": "き",
+  "m": "spirit, mood",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-45",
+  "e": "比べる",
+  "k": "くらべる",
+  "m": "to compare",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-46",
+  "e": "ほとんど",
+  "k": "ほとんど",
+  "m": "mostly, almost",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-47",
+  "e": "つもり",
+  "k": "つもり",
+  "m": "intention, plan",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-48",
+  "e": "郊外",
+  "k": "こうがい",
+  "m": "suburb, outskirts",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-49",
+  "e": "だめ",
+  "k": "だめ",
+  "m": "useless, no good, hopeless",
+  "pos": [
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-50",
+  "e": "売り場",
+  "k": "うりば",
+  "m": "place where things are sold",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-51",
+  "e": "正月",
+  "k": "しょうがつ",
+  "m": "New Year, New Year's Day",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-52",
+  "e": "規則",
+  "k": "きそく",
+  "m": "rule, regulation",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-53",
+  "e": "うん",
+  "k": "うん",
+  "m": "yes (informal), all right (ok)",
+  "pos": [
+   "int"
+  ]
+ },
+ {
+  "id": "n4-54",
+  "e": "発音",
+  "k": "はつおん",
+  "m": "pronunciation",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-55",
+  "e": "焼く",
+  "k": "やく",
+  "m": "to bake, to grill",
+  "pos": [
+   "v5k",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-56",
+  "e": "屋上",
+  "k": "おくじょう",
+  "m": "rooftop",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-57",
+  "e": "失礼",
+  "k": "しつれい",
+  "m": "discourtesy, impoliteness; Excuse me",
+  "pos": [
+   "n",
+   "vs",
+   "vi",
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-58",
+  "e": "ごみ",
+  "k": "ごみ",
+  "m": "trash, garbage",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-59",
+  "e": "アフリカ",
+  "k": "アフリカ",
+  "m": "Africa",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-60",
+  "e": "点",
+  "k": "てん",
+  "m": "mark, score, grade; point, dot",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-61",
+  "e": "一生懸命",
+  "k": "いっしょうけんめい",
+  "m": "very hard (as in \"to work hard\"), with utmost effort",
+  "pos": [
+   "adv",
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-62",
+  "e": "今度",
+  "k": "こんど",
+  "m": "now, this time, near future, one of these days, next time",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-63",
+  "e": "機会",
+  "k": "きかい",
+  "m": "chance, opportunity",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-64",
+  "e": "建てる",
+  "k": "たてる",
+  "m": "to build",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-65",
+  "e": "複雑",
+  "k": "ふくざつ",
+  "m": "complexity, complication",
+  "pos": [
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-66",
+  "e": "彼",
+  "k": "かれ",
+  "m": "he, boyfriend",
+  "pos": [
+   "pn"
+  ]
+ },
+ {
+  "id": "n4-67",
+  "e": "いらっしゃる",
+  "k": "いらっしゃる",
+  "m": "-- honorific expression for いく, くる, and いる --",
+  "pos": [
+   "v5aru",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-68",
+  "e": "布団",
+  "k": "ふとん",
+  "m": "futon",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-69",
+  "e": "大事",
+  "k": "だいじ",
+  "m": "important, valuable, serious matter",
+  "pos": [
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-70",
+  "e": "贈り物",
+  "k": "おくりもの",
+  "m": "a gift; a present",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-71",
+  "e": "泥棒",
+  "k": "どろぼう",
+  "m": "thief; burglar",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-72",
+  "e": "～製",
+  "k": "～せい",
+  "m": "made in ~",
+  "pos": [
+   "n-suf",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-73",
+  "e": "注意",
+  "k": "ちゅうい",
+  "m": "caution, attention",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-74",
+  "e": "台風",
+  "k": "たいふう",
+  "m": "typhoon",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-75",
+  "e": "日",
+  "k": "ひ",
+  "m": "sun, sunshine, day",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-76",
+  "e": "～軒",
+  "k": "～けん",
+  "m": "counter for houses",
+  "pos": [
+   "suf",
+   "ctr"
+  ]
+ },
+ {
+  "id": "n4-77",
+  "e": "そう",
+  "k": "そう",
+  "m": "really, (is that) so; yes, right",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-78",
+  "e": "通る",
+  "k": "とおる",
+  "m": "to pass (by), to go through",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-79",
+  "e": "過ぎる",
+  "k": "すぎる",
+  "m": "to exceed, to go beyond",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-80",
+  "e": "レポート; リポート",
+  "k": "レポート; リポート",
+  "m": "report",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-81",
+  "e": "葉",
+  "k": "は",
+  "m": "leaf",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-82",
+  "e": "必要",
+  "k": "ひつよう",
+  "m": "necessary",
+  "pos": [
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-83",
+  "e": "課長",
+  "k": "かちょう",
+  "m": "section manager",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-84",
+  "e": "地震",
+  "k": "じしん",
+  "m": "earthquake",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-85",
+  "e": "すると",
+  "k": "すると",
+  "m": "and, then",
+  "pos": [
+   "conj"
+  ]
+ },
+ {
+  "id": "n4-86",
+  "e": "止める",
+  "k": "やめる",
+  "m": "to end, to stop",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-87",
+  "e": "ガラス",
+  "k": "ガラス",
+  "m": "glass, pane",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-88",
+  "e": "～学部",
+  "k": "～がくぶ",
+  "m": "department of a university",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-89",
+  "e": "厳しい",
+  "k": "きびしい",
+  "m": "hard; rigorous; strict",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-90",
+  "e": "エスカレーター",
+  "k": "エスカレーター",
+  "m": "escalator",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-91",
+  "e": "人口",
+  "k": "じんこう",
+  "m": "population",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-92",
+  "e": "月",
+  "k": "つき",
+  "m": "moon",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-93",
+  "e": "絹",
+  "k": "きぬ",
+  "m": "silk",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-94",
+  "e": "ちっとも",
+  "k": "ちっとも",
+  "m": "not at all (neg. verb)",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-95",
+  "e": "深い",
+  "k": "ふかい",
+  "m": "deep, profound",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-96",
+  "e": "壊れる",
+  "k": "こわれる",
+  "m": "to be broken, to break",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-97",
+  "e": "揺れる",
+  "k": "ゆれる",
+  "m": "to shake, to sway",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-98",
+  "e": "落る",
+  "k": "おちる",
+  "m": "to fall, to drop",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-99",
+  "e": "できるだけ",
+  "k": "できるだけ",
+  "m": "if at all possible, as much as possible",
+  "pos": [
+   "exp",
+   "adv",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-100",
+  "e": "悲しい",
+  "k": "かなしい",
+  "m": "sad, sorrowful",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-101",
+  "e": "中学校",
+  "k": "ちゅうがっこう",
+  "m": "junior high school pupil",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-102",
+  "e": "ガス",
+  "k": "ガス",
+  "m": "gas",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-103",
+  "e": "祈る",
+  "k": "いのる",
+  "m": "to pray; to wish",
+  "pos": [
+   "v5r",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-104",
+  "e": "盛ん",
+  "k": "さかん",
+  "m": "prosperous, active, thriving",
+  "pos": [
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-105",
+  "e": "アルバイト",
+  "k": "アルバイト",
+  "m": "part-time job",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-106",
+  "e": "起こす",
+  "k": "おこす",
+  "m": "to wake (someone) up",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-107",
+  "e": "致す",
+  "k": "いたす",
+  "m": "-- extra-modest expression for する --",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-108",
+  "e": "噛む",
+  "k": "かむ",
+  "m": "to bite, to chew",
+  "pos": [
+   "v5m",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-109",
+  "e": "赤ちゃん",
+  "k": "あかちゃん",
+  "m": "baby, infant",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-110",
+  "e": "浅い",
+  "k": "あさい",
+  "m": "shallow, superficial",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-111",
+  "e": "嘘",
+  "k": "うそ",
+  "m": "lie",
+  "pos": [
+   "n",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-112",
+  "e": "小説",
+  "k": "しょうせつ",
+  "m": "novel",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-113",
+  "e": "親",
+  "k": "おや",
+  "m": "a parent",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-114",
+  "e": "それに",
+  "k": "それに",
+  "m": "moreover; besides",
+  "pos": [
+   "conj"
+  ]
+ },
+ {
+  "id": "n4-115",
+  "e": "西洋",
+  "k": "せいよう",
+  "m": "the West, Western countries",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-116",
+  "e": "思う",
+  "k": "おもう",
+  "m": "to think, to feel",
+  "pos": [
+   "v5u",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-117",
+  "e": "パート (タイム)",
+  "k": "パート (タイム)",
+  "m": "part time (esp. female part time employees)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-118",
+  "e": "時代",
+  "k": "じだい",
+  "m": "age, period, epoch, era",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-119",
+  "e": "申し上げる",
+  "k": "もうしあげる",
+  "m": "(humble)to say, to tell",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-120",
+  "e": "～式",
+  "k": "～しき",
+  "m": "~ ceremony; ~ style",
+  "pos": [
+   "n",
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-121",
+  "e": "出席",
+  "k": "しゅっせきする",
+  "m": "attendance",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-122",
+  "e": "～家",
+  "k": "～か",
+  "m": "person who is specialized in ~",
+  "pos": [
+   "suf"
+  ]
+ },
+ {
+  "id": "n4-123",
+  "e": "迎える",
+  "k": "むかえる",
+  "m": "to welcome; to meet; to greet",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-124",
+  "e": "触る",
+  "k": "さわる",
+  "m": "to touch, to feel",
+  "pos": [
+   "v5r",
+   "vi",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-125",
+  "e": "建て",
+  "k": "～だて",
+  "m": "~ storied, separate housing",
+  "pos": [
+   "suf"
+  ]
+ },
+ {
+  "id": "n4-126",
+  "e": "社長",
+  "k": "しゃちょう",
+  "m": "president of a company",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-127",
+  "e": "動物園",
+  "k": "どうぶつえん",
+  "m": "zoo",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-128",
+  "e": "捕まえる",
+  "k": "つかまえる",
+  "m": "to catch, to arrest",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-129",
+  "e": "季節",
+  "k": "きせつ",
+  "m": "season (in reference to weather)",
+  "pos": [
+   "n",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-130",
+  "e": "寄る",
+  "k": "よる",
+  "m": "to stop by",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-131",
+  "e": "決まる",
+  "k": "きまる",
+  "m": "to be set; fixed (v.i.)",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-132",
+  "e": "開く",
+  "k": "ひらく",
+  "m": "to open; to hold (an event)",
+  "pos": [
+   "v5k",
+   "vi",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-133",
+  "e": "逃げる",
+  "k": "にげる",
+  "m": "to escape, to run away",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-134",
+  "e": "だから",
+  "k": "だから",
+  "m": "so; therefore",
+  "pos": [
+   "conj"
+  ]
+ },
+ {
+  "id": "n4-135",
+  "e": "残念",
+  "k": "ざんねん",
+  "m": "regret; regrettable",
+  "pos": [
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-136",
+  "e": "畳",
+  "k": "たたみ",
+  "m": "tatami mat (Japanese straw mat)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-137",
+  "e": "丁寧",
+  "k": "ていねい",
+  "m": "polite, courteous, careful",
+  "pos": [
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-138",
+  "e": "地理",
+  "k": "ちり",
+  "m": "geography",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-139",
+  "e": "さっき",
+  "k": "さっき",
+  "m": "a little while ago",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-140",
+  "e": "怖い",
+  "k": "こわい",
+  "m": "scary, frightening",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-141",
+  "e": "包む",
+  "k": "つつむ",
+  "m": "to wrap, to cover",
+  "pos": [
+   "v5m",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-142",
+  "e": "なるべく",
+  "k": "なるべく",
+  "m": "if possible, as much as possible",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-143",
+  "e": "無理",
+  "k": "むり",
+  "m": "unreasonable, impossible",
+  "pos": [
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-144",
+  "e": "サンドイッチ",
+  "k": "サンドイッチ",
+  "m": "sandwich",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-145",
+  "e": "会議室",
+  "k": "かいぎしつ",
+  "m": "conference room",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-146",
+  "e": "品物",
+  "k": "しなもの",
+  "m": "goods",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-147",
+  "e": "人形",
+  "k": "にんぎょう",
+  "m": "doll, figure",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-148",
+  "e": "利用",
+  "k": "りよう",
+  "m": "use, utilization",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-149",
+  "e": "飾る",
+  "k": "かざる",
+  "m": "to decorate, to adorn",
+  "pos": [
+   "v5r",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-150",
+  "e": "止める",
+  "k": "とめる",
+  "m": "to stop (something)",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-151",
+  "e": "恥ずかしい",
+  "k": "はずかしい",
+  "m": "ashamed, embarrassed",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-152",
+  "e": "いくら～ても",
+  "k": "いくら～ても",
+  "m": "however much one may ~",
+  "pos": [
+   "exp"
+  ]
+ },
+ {
+  "id": "n4-153",
+  "e": "用事",
+  "k": "ようじ",
+  "m": "business to take care of; tasks; errands",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-154",
+  "e": "ビル",
+  "k": "ビル",
+  "m": "(abbr.) building",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-155",
+  "e": "けんかする",
+  "k": "けんかする",
+  "m": "quarrel",
+  "pos": [
+   "vs-i"
+  ]
+ },
+ {
+  "id": "n4-156",
+  "e": "頑張る",
+  "k": "がんばる",
+  "m": "to try one's best, to try hard, to persist",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-157",
+  "e": "投げる",
+  "k": "なげる",
+  "m": "to pitch, to cast away",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-158",
+  "e": "故障",
+  "k": "こしょうする",
+  "m": "breakdown",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-159",
+  "e": "力",
+  "k": "ちから",
+  "m": "strength, power",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-160",
+  "e": "受ける",
+  "k": "うける",
+  "m": "to take (an examination, interview, etc.); to receive",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-161",
+  "e": "気分",
+  "k": "きぶん",
+  "m": "feeling, mood",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-162",
+  "e": "間違える",
+  "k": "まちがえる",
+  "m": "to make a mistake",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-163",
+  "e": "そんな",
+  "k": "そんな",
+  "m": "such, like that, that sort of",
+  "pos": [
+   "adj-pn"
+  ]
+ },
+ {
+  "id": "n4-164",
+  "e": "星",
+  "k": "ほし",
+  "m": "star",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-165",
+  "e": "場合",
+  "k": "ばあい",
+  "m": "case, situation",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-166",
+  "e": "やっと",
+  "k": "やっと",
+  "m": "at last, finally",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-167",
+  "e": "足りる",
+  "k": "たりる",
+  "m": "to be sufficient; to be enough",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-168",
+  "e": "行う",
+  "k": "おこなう",
+  "m": "to carry out; to conduct (typically used in written language)",
+  "pos": [
+   "v5u",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-169",
+  "e": "ぶどう",
+  "k": "ぶどう",
+  "m": "grapes",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-170",
+  "e": "無くなる",
+  "k": "なくなる",
+  "m": "to disappear, to get lost",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-171",
+  "e": "準備",
+  "k": "じゅんびする",
+  "m": "prepare",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-172",
+  "e": "世界",
+  "k": "せかい",
+  "m": "world",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-173",
+  "e": "住所",
+  "k": "じゅうしょ",
+  "m": "address; place of residence",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-174",
+  "e": "再来月",
+  "k": "さらいげつ",
+  "m": "the month after next",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-175",
+  "e": "林",
+  "k": "はやし",
+  "m": "woods, forest",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-176",
+  "e": "倍",
+  "k": "ばい",
+  "m": "double",
+  "pos": [
+   "n",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-177",
+  "e": "痩せる",
+  "k": "やせる",
+  "m": "to lose weight",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-178",
+  "e": "線",
+  "k": "せん",
+  "m": "line, wire",
+  "pos": [
+   "n",
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-179",
+  "e": "戦争",
+  "k": "せんそう",
+  "m": "war",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-180",
+  "e": "決める",
+  "k": "きめる",
+  "m": "to decide (v.t.)",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-181",
+  "e": "調べる",
+  "k": "しらべる",
+  "m": "to check; to look up; to inquire; to search",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-182",
+  "e": "寝坊",
+  "k": "ねぼう",
+  "m": "sleeping in late",
+  "pos": [
+   "n",
+   "vs",
+   "vi",
+   "adj-na",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-183",
+  "e": "パパ",
+  "k": "パパ",
+  "m": "papa, daddy",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-184",
+  "e": "光る",
+  "k": "ひかる",
+  "m": "to shine, to glitter",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-185",
+  "e": "夫",
+  "k": "おっと",
+  "m": "husband",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-186",
+  "e": "雲",
+  "k": "くも",
+  "m": "cloud",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-187",
+  "e": "坂",
+  "k": "さか",
+  "m": "slope, hill",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-188",
+  "e": "～(て) しまう",
+  "k": "～(て) しまう",
+  "m": "to end up ~",
+  "pos": [
+   "v5u",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-189",
+  "e": "飛行場",
+  "k": "ひこうじょう",
+  "m": "airport",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-190",
+  "e": "柔道",
+  "k": "じゅうどう",
+  "m": "judo",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-191",
+  "e": "決して",
+  "k": "けっして",
+  "m": "never",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-192",
+  "e": "事務所",
+  "k": "じむしょ",
+  "m": "office",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-193",
+  "e": "連絡",
+  "k": "れんらく",
+  "m": "communication, contact, connection",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-194",
+  "e": "小学校",
+  "k": "しょうがっこう",
+  "m": "elementary school",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-195",
+  "e": "客",
+  "k": "きゃく",
+  "m": "guest, customer",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-196",
+  "e": "昔",
+  "k": "むかし",
+  "m": "old days; past",
+  "pos": [
+   "n",
+   "adj-no",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-197",
+  "e": "美しい",
+  "k": "うつくしい",
+  "m": "beautiful, lovely",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-198",
+  "e": "捨てる",
+  "k": "すてる",
+  "m": "throw away (trash), dump, discard",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-199",
+  "e": "なさる",
+  "k": "なさる",
+  "m": "-- honorific expression for する --",
+  "pos": [
+   "v5aru",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-200",
+  "e": "事",
+  "k": "こと",
+  "m": "thing(s), matter(s), fact",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-201",
+  "e": "どんどん",
+  "k": "どんどん",
+  "m": "quickly and steadily; at a rapid pace",
+  "pos": [
+   "adv",
+   "adv-to"
+  ]
+ },
+ {
+  "id": "n4-202",
+  "e": "試合",
+  "k": "しあい",
+  "m": "match, game, competition",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-203",
+  "e": "適当",
+  "k": "てきとう",
+  "m": "fitness, suitability",
+  "pos": [
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-204",
+  "e": "素晴らしい",
+  "k": "すばらしい",
+  "m": "wonderful; terrific",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-205",
+  "e": "美術館",
+  "k": "びじゅつかん",
+  "m": "art gallery, art museum",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-206",
+  "e": "文法",
+  "k": "ぶんぽう",
+  "m": "grammar",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-207",
+  "e": "終わり",
+  "k": "おわり",
+  "m": "end",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-208",
+  "e": "壁",
+  "k": "かべ",
+  "m": "wall",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-209",
+  "e": "一度",
+  "k": "いちど",
+  "m": "once, one time",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-210",
+  "e": "お礼",
+  "k": "おれい",
+  "m": "expression of gratitude; thanking; gift of appreciation; bow",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-211",
+  "e": "親切",
+  "k": "しんせつ",
+  "m": "kindness",
+  "pos": [
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-212",
+  "e": "知らせる",
+  "k": "しらせる",
+  "m": "to notify",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-213",
+  "e": "歯医者",
+  "k": "はいしゃ",
+  "m": "dentist",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-214",
+  "e": "熱心",
+  "k": "ねっしん",
+  "m": "enthusiasm",
+  "pos": [
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-215",
+  "e": "始める",
+  "k": "はじめる",
+  "m": "to start, to begin",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-216",
+  "e": "もらう",
+  "k": "もらう",
+  "m": "to receive",
+  "pos": [
+   "v5u",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-217",
+  "e": "泣く",
+  "k": "なく",
+  "m": "to cry",
+  "pos": [
+   "v5k",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-218",
+  "e": "治る",
+  "k": "なおる",
+  "m": "to get better; to recover from illness (v.i.)",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-219",
+  "e": "熱",
+  "k": "ねつ",
+  "m": "fever, temperature",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-220",
+  "e": "お祭り",
+  "k": "おまつり",
+  "m": "festival",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-221",
+  "e": "水道",
+  "k": "すいどう",
+  "m": "water service, water line",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-222",
+  "e": "匂い",
+  "k": "におい",
+  "m": "odor, smell",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-223",
+  "e": "ベル",
+  "k": "ベル",
+  "m": "bell",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-224",
+  "e": "赤ん坊",
+  "k": "あかんぼう",
+  "m": "baby",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-225",
+  "e": "おかしい",
+  "k": "おかしい",
+  "m": "strange; odd; funny",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-226",
+  "e": "事故",
+  "k": "じこ",
+  "m": "accident",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-227",
+  "e": "変",
+  "k": "へん",
+  "m": "strange, odd",
+  "pos": [
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-228",
+  "e": "辞典",
+  "k": "じてん",
+  "m": "encyclopedia, reference book",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-229",
+  "e": "残る",
+  "k": "のこる",
+  "m": "to remain (v.i.), to be left",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-230",
+  "e": "立てる",
+  "k": "たてる",
+  "m": "to stand (something) up, to erect (something)",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-231",
+  "e": "くれる",
+  "k": "くれる",
+  "m": "to give, to do for",
+  "pos": [
+   "v1-s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-232",
+  "e": "～員",
+  "k": "～いん",
+  "m": "member of ~",
+  "pos": [
+   "n",
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-233",
+  "e": "原因",
+  "k": "げんいん",
+  "m": "cause, origin, source",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-234",
+  "e": "驚く",
+  "k": "おどろく",
+  "m": "to be surprised, to be astonished",
+  "pos": [
+   "v5k",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-235",
+  "e": "いただく",
+  "k": "頂く",
+  "m": "-- extra-modest expression for たべる and のむ; humble expression for もらう --",
+  "pos": [
+   "v5k",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-236",
+  "e": "祖母",
+  "k": "そぼ",
+  "m": "grandmother",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-237",
+  "e": "場所",
+  "k": "ばしょ",
+  "m": "place, location",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-238",
+  "e": "答",
+  "k": "こたえ",
+  "m": "answer, response",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-239",
+  "e": "もちろん",
+  "k": "もちろん",
+  "m": "certainly, of course",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-240",
+  "e": "漬ける",
+  "k": "つける",
+  "m": "to soak, to moisten, to pickle",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-241",
+  "e": "受付",
+  "k": "うけつけ",
+  "m": "reception(ist) desk",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-242",
+  "e": "内",
+  "k": "うち",
+  "m": "within, inside",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-243",
+  "e": "スクリーン",
+  "k": "スクリーン",
+  "m": "screen",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-244",
+  "e": "増える",
+  "k": "ふえる",
+  "m": "to increase, to multiply",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-245",
+  "e": "または",
+  "k": "または",
+  "m": "or, otherwise",
+  "pos": [
+   "conj"
+  ]
+ },
+ {
+  "id": "n4-246",
+  "e": "けがする",
+  "k": "けがする",
+  "m": "injury (to animate object), hurt",
+  "pos": [
+   "vs-i"
+  ]
+ },
+ {
+  "id": "n4-247",
+  "e": "以下",
+  "k": "いか",
+  "m": "less than, below",
+  "pos": [
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-248",
+  "e": "選ぶ",
+  "k": "えらぶ",
+  "m": "to choose; to select",
+  "pos": [
+   "v5b",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-249",
+  "e": "～ばかり",
+  "k": "～ばかり",
+  "m": "just did ~, only",
+  "pos": [
+   "prt"
+  ]
+ },
+ {
+  "id": "n4-250",
+  "e": "心",
+  "k": "こころ",
+  "m": "heart, mind",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-251",
+  "e": "～だす",
+  "k": "～だす",
+  "m": "to start doing ~",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-252",
+  "e": "サラダ",
+  "k": "サラダ",
+  "m": "salad",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-253",
+  "e": "届ける",
+  "k": "とどける",
+  "m": "to deliver (v.t.)",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-254",
+  "e": "挨拶",
+  "k": "あいさつする",
+  "m": "greet(ing)",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-255",
+  "e": "景色",
+  "k": "けしき",
+  "m": "scenery, landscape",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-256",
+  "e": "確か",
+  "k": "たしか",
+  "m": "if I remember correctly; certain, definite",
+  "pos": [
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-257",
+  "e": "ステーキ",
+  "k": "ステーキ",
+  "m": "steak",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-258",
+  "e": "食料品",
+  "k": "しょくりょうひん",
+  "m": "foodstuff, groceries",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-259",
+  "e": "森",
+  "k": "もり",
+  "m": "forest",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-260",
+  "e": "以内",
+  "k": "いない",
+  "m": "within, less (no more) than",
+  "pos": [
+   "n",
+   "n-suf",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-261",
+  "e": "予定",
+  "k": "よてい",
+  "m": "plans, arrangement, schedule",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-262",
+  "e": "オーバー",
+  "k": "オーバー",
+  "m": "overcoat; over, exceeding, exaggeration",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-263",
+  "e": "乾く",
+  "k": "かわく",
+  "m": "to get dry",
+  "pos": [
+   "v5k",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-264",
+  "e": "石",
+  "k": "いし",
+  "m": "stone",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-265",
+  "e": "思い出す",
+  "k": "おもいだす",
+  "m": "to recall, to remember",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-266",
+  "e": "踊る",
+  "k": "おどる",
+  "m": "to dance",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-267",
+  "e": "細かい",
+  "k": "こまかい",
+  "m": "small; fine, minute",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-268",
+  "e": "塗る",
+  "k": "ぬる",
+  "m": "to paint, to plaster",
+  "pos": [
+   "v5r",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-269",
+  "e": "ご主人",
+  "k": "ごしゅじん",
+  "m": "(your, her) husband",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-270",
+  "e": "珍しい",
+  "k": "めずらしい",
+  "m": "unusual, rare",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-271",
+  "e": "用",
+  "k": "よう",
+  "m": "errand, task, business (to take care of)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-272",
+  "e": "公務員",
+  "k": "こうむいん",
+  "m": "government worker, public servant",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-273",
+  "e": "お嬢さん",
+  "k": "おじょうさん",
+  "m": "(someone's) daughter (polite)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-274",
+  "e": "用意",
+  "k": "ようい",
+  "m": "preparation",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-275",
+  "e": "探す",
+  "k": "さがす",
+  "m": "to search, to seek, to look for",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-276",
+  "e": "形",
+  "k": "かたち",
+  "m": "shape",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-277",
+  "e": "運転",
+  "k": "うんてんする",
+  "m": "driving",
+  "pos": [
+   "n",
+   "vs",
+   "vt",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-278",
+  "e": "すっかり",
+  "k": "すっかり",
+  "m": "all, completely",
+  "pos": [
+   "adv",
+   "adv-to"
+  ]
+ },
+ {
+  "id": "n4-279",
+  "e": "アナウンサー",
+  "k": "アナウンサー",
+  "m": "announcer",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-280",
+  "e": "お土産",
+  "k": "おみやげ",
+  "m": "souvenir",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-281",
+  "e": "消しゴム",
+  "k": "けしゴム",
+  "m": "eraser",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-282",
+  "e": "旅館",
+  "k": "りょかん",
+  "m": "a Japanese inn",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-283",
+  "e": "海岸",
+  "k": "かいがん",
+  "m": "coast, seashore",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-284",
+  "e": "寂しい",
+  "k": "さびしい",
+  "m": "lonely, lonesome",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-285",
+  "e": "火",
+  "k": "ひ",
+  "m": "fire",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-286",
+  "e": "育てる",
+  "k": "そだてる",
+  "m": "to raise (v.t.); to bring up",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-287",
+  "e": "味噌",
+  "k": "みそ",
+  "m": "miso, bean paste",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-288",
+  "e": "お祝い",
+  "k": "おいわい",
+  "m": "congratulation, celebration",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-289",
+  "e": "乗り物",
+  "k": "のりもの",
+  "m": "vehicle",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-290",
+  "e": "案内",
+  "k": "あんないする",
+  "m": "information, guidance",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-291",
+  "e": "通う",
+  "k": "かよう",
+  "m": "to go back and forth; to commute",
+  "pos": [
+   "v5u",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-292",
+  "e": "連れる",
+  "k": "つれる",
+  "m": "to lead, to take (a person)",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-293",
+  "e": "技術",
+  "k": "ぎじゅつ",
+  "m": "technique, technology, skill",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-294",
+  "e": "小鳥",
+  "k": "ことり",
+  "m": "small bird",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-295",
+  "e": "下宿",
+  "k": "げしゅく",
+  "m": "lodging, boarding house",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-296",
+  "e": "ジャム",
+  "k": "ジャム",
+  "m": "jam",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-297",
+  "e": "招待",
+  "k": "しょうたいする",
+  "m": "invitation",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-298",
+  "e": "鏡",
+  "k": "かがみ",
+  "m": "mirror",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-299",
+  "e": "はず",
+  "k": "はず",
+  "m": "it should be so",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-300",
+  "e": "法律",
+  "k": "ほうりつ",
+  "m": "law",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-301",
+  "e": "進む",
+  "k": "すすむ",
+  "m": "to advance, to proceed",
+  "pos": [
+   "v5m",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-302",
+  "e": "楽む",
+  "k": "たのしむ",
+  "m": "to enjoy",
+  "pos": [
+   "v5m",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-303",
+  "e": "貿易",
+  "k": "ぼうえき",
+  "m": "trade",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-304",
+  "e": "反対",
+  "k": "はんたい",
+  "m": "oppose, opposition, resistance",
+  "pos": [
+   "n",
+   "vs",
+   "vi",
+   "adj-no",
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-305",
+  "e": "おる",
+  "k": "おる",
+  "m": "-- extra-modest expression for いる --",
+  "pos": [
+   "v5r",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-306",
+  "e": "申す",
+  "k": "もうす",
+  "m": "-- extra-modest (humble) expression for 言う (いう) --",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-307",
+  "e": "試験",
+  "k": "しけん",
+  "m": "an exam",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-308",
+  "e": "真面目",
+  "k": "まじめ",
+  "m": "diligent, serious",
+  "pos": [
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-309",
+  "e": "ごらんになる",
+  "k": "ごらんになる",
+  "m": "-- honorific expression for みる --",
+  "pos": [
+   "exp",
+   "v5r"
+  ]
+ },
+ {
+  "id": "n4-310",
+  "e": "店員",
+  "k": "てんいん",
+  "m": "clerk; shop-employee",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-311",
+  "e": "泊まる",
+  "k": "とまる",
+  "m": "to stay (over night) (v.i.)",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-312",
+  "e": "よろしい",
+  "k": "よろしい",
+  "m": "(hon.) good, OK, all right",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-313",
+  "e": "今夜",
+  "k": "こんや",
+  "m": "this evening, tonight",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-314",
+  "e": "おつり",
+  "k": "おつり",
+  "m": "change; balance of money returned to the purchaser",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-315",
+  "e": "チェックする",
+  "k": "チェックする",
+  "m": "check",
+  "pos": [
+   "vs-i"
+  ]
+ },
+ {
+  "id": "n4-316",
+  "e": "会話",
+  "k": "かいわ",
+  "m": "conversation",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-317",
+  "e": "空気",
+  "k": "くうき",
+  "m": "air, atmosphere",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-318",
+  "e": "交通",
+  "k": "こうつう",
+  "m": "traffic, transportation",
+  "pos": [
+   "n",
+   "vs"
+  ]
+ },
+ {
+  "id": "n4-319",
+  "e": "ワープロ",
+  "k": "ワープロ",
+  "m": "word processor",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-320",
+  "e": "喜ぶ",
+  "k": "よろこぶ",
+  "m": "to rejoice, to be delighted, to be glad",
+  "pos": [
+   "v5b",
+   "vt",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-321",
+  "e": "急行",
+  "k": "きゅうこう",
+  "m": "express train or bus",
+  "pos": [
+   "n",
+   "vs",
+   "adj-no",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-322",
+  "e": "皆",
+  "k": "みな",
+  "m": "everyone",
+  "pos": [
+   "n",
+   "pn",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-323",
+  "e": "味",
+  "k": "あじ",
+  "m": "flavor, taste",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-324",
+  "e": "空港",
+  "k": "くうこう",
+  "m": "airport",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-325",
+  "e": "手袋",
+  "k": "てぶくろ",
+  "m": "glove(s)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-326",
+  "e": "校長",
+  "k": "こうちょう",
+  "m": "principal, headmaster",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-327",
+  "e": "ごちそう",
+  "k": "ごちそう",
+  "m": "feast, treating (someone)",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-328",
+  "e": "踊り",
+  "k": "おどり",
+  "m": "dance",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-329",
+  "e": "興味",
+  "k": "きょうみ",
+  "m": "interest (in something)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-330",
+  "e": "引っ越す",
+  "k": "ひっこす",
+  "m": "to move to a new place of residence",
+  "pos": [
+   "v5s",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-331",
+  "e": "冷房",
+  "k": "れいぼう",
+  "m": "cooling, air conditioning",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-332",
+  "e": "都合",
+  "k": "つごう",
+  "m": "circumstances, convenience",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-333",
+  "e": "遠慮",
+  "k": "えんりょする",
+  "m": "restraint, reserve, hesitate",
+  "pos": [
+   "n",
+   "vs",
+   "vt",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-334",
+  "e": "亡くなる",
+  "k": "なくなる",
+  "m": "to pass away",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-335",
+  "e": "科学",
+  "k": "かがく",
+  "m": "science",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-336",
+  "e": "はっきり",
+  "k": "はっきり",
+  "m": "clearly, distinctly",
+  "pos": [
+   "adv",
+   "adv-to"
+  ]
+ },
+ {
+  "id": "n4-337",
+  "e": "差し上げる",
+  "k": "さしあげる",
+  "m": "-- humble expression for あげる --",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-338",
+  "e": "気持ち",
+  "k": "きもち",
+  "m": "feeling, sensation, mood",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-339",
+  "e": "祖父",
+  "k": "そふ",
+  "m": "grandfather",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-340",
+  "e": "港",
+  "k": "みなと",
+  "m": "harbor, port",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-341",
+  "e": "予約",
+  "k": "よやく",
+  "m": "reservation",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-342",
+  "e": "凄い",
+  "k": "すごい",
+  "m": "terrific, great",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-343",
+  "e": "入学",
+  "k": "にゅうがくする",
+  "m": "entry to school or university",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-344",
+  "e": "片付ける",
+  "k": "かたづける",
+  "m": "to (clean) tidy up (v.t.), to put away",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-345",
+  "e": "写す",
+  "k": "うつす",
+  "m": "to copy (v.t.); to photograph",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-346",
+  "e": "パソコン",
+  "k": "パソコン",
+  "m": "(personal) computer",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-347",
+  "e": "部長",
+  "k": "ぶちょう",
+  "m": "department (division) manager",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-348",
+  "e": "火事",
+  "k": "かじ",
+  "m": "fire",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-349",
+  "e": "足す",
+  "k": "たす",
+  "m": "to add (numbers)",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-350",
+  "e": "教会",
+  "k": "きょうかい",
+  "m": "church",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-351",
+  "e": "彼ら",
+  "k": "かれら",
+  "m": "they (usually male)",
+  "pos": [
+   "pn"
+  ]
+ },
+ {
+  "id": "n4-352",
+  "e": "一杯",
+  "k": "いっぱい",
+  "m": "full, to the utmost",
+  "pos": [
+   "n",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-353",
+  "e": "アメリカ",
+  "k": "アメリカ",
+  "m": "America, U.S.A.",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-354",
+  "e": "男性",
+  "k": "だんせい",
+  "m": "man; male",
+  "pos": [
+   "n",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-355",
+  "e": "理由",
+  "k": "りゆう",
+  "m": "reason",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-356",
+  "e": "生産",
+  "k": "せいさんする",
+  "m": "production; to produce",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-357",
+  "e": "着物",
+  "k": "きもの",
+  "m": "kimono; Japanese traditional dress",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-358",
+  "e": "おもちゃ",
+  "k": "おもちゃ",
+  "m": "a toy",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-359",
+  "e": "暮れる",
+  "k": "くれる",
+  "m": "to get dark, to come to an end",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-360",
+  "e": "釣る",
+  "k": "つる",
+  "m": "to fish",
+  "pos": [
+   "v5r",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-361",
+  "e": "～ちゃん",
+  "k": "～ちゃん",
+  "m": "suffix for familiar (female) person",
+  "pos": [
+   "suf"
+  ]
+ },
+ {
+  "id": "n4-362",
+  "e": "打つ",
+  "k": "うつ",
+  "m": "to hit, to strike",
+  "pos": [
+   "v5t",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-363",
+  "e": "あんな",
+  "k": "あんな",
+  "m": "such, like that",
+  "pos": [
+   "adj-pn"
+  ]
+ },
+ {
+  "id": "n4-364",
+  "e": "謝る",
+  "k": "あやまる",
+  "m": "to apologize",
+  "pos": [
+   "v5r",
+   "vt",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-365",
+  "e": "昼間",
+  "k": "ひるま",
+  "m": "daytime, during the day",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-366",
+  "e": "教育",
+  "k": "きょういく",
+  "m": "education",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-367",
+  "e": "女性",
+  "k": "じょせい",
+  "m": "woman",
+  "pos": [
+   "n",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-368",
+  "e": "米",
+  "k": "こめ",
+  "m": "uncooked rice",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-369",
+  "e": "邪魔",
+  "k": "じゃま",
+  "m": "hindrance, intrusion",
+  "pos": [
+   "n",
+   "adj-na",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-370",
+  "e": "国際",
+  "k": "こくさい",
+  "m": "international",
+  "pos": [
+   "adj-no",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-371",
+  "e": "隅",
+  "k": "すみ",
+  "m": "corner",
+  "pos": [
+   "n",
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-372",
+  "e": "伺う",
+  "k": "うかがう",
+  "m": "humble form of 行く (いく), 聞く (きく) and 来る (くる)",
+  "pos": [
+   "v5u",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-373",
+  "e": "再来週",
+  "k": "さらいしゅう",
+  "m": "the week after next",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-374",
+  "e": "夢",
+  "k": "ゆめ",
+  "m": "a dream",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-375",
+  "e": "喉",
+  "k": "のど",
+  "m": "throat",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-376",
+  "e": "最近",
+  "k": "さいきん",
+  "m": "recently, nowadays, in recent years, most recent, latest",
+  "pos": [
+   "n",
+   "adj-no",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-377",
+  "e": "周り",
+  "k": "まわり",
+  "m": "surroundings",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-378",
+  "e": "歴史",
+  "k": "れきし",
+  "m": "history",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-379",
+  "e": "不便",
+  "k": "ふべん",
+  "m": "inconvenience",
+  "pos": [
+   "n",
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-380",
+  "e": "血",
+  "k": "ち",
+  "m": "blood",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-381",
+  "e": "～続ける",
+  "k": "～つづける",
+  "m": "to continue doing ~",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-382",
+  "e": "毛",
+  "k": "け",
+  "m": "hair, fur",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-383",
+  "e": "ひどい",
+  "k": "ひどい",
+  "m": "terrible, awful, unfair, cruel",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-384",
+  "e": "例えば",
+  "k": "たとえば",
+  "m": "for example, e.g.",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-385",
+  "e": "中々",
+  "k": "なかなか",
+  "m": "very, considerably, quite",
+  "pos": [
+   "adv",
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-386",
+  "e": "随分",
+  "k": "ずいぶん",
+  "m": "extremely",
+  "pos": [
+   "adv",
+   "adv-to"
+  ]
+ },
+ {
+  "id": "n4-387",
+  "e": "～やすい",
+  "k": "～やすい",
+  "m": "easy to do ~",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-388",
+  "e": "押し入れ",
+  "k": "おしいれ",
+  "m": "closet",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-389",
+  "e": "電灯",
+  "k": "でんとう",
+  "m": "electric light",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-390",
+  "e": "叱る",
+  "k": "しかる",
+  "m": "to scold",
+  "pos": [
+   "v5r",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-391",
+  "e": "サンダル",
+  "k": "サンダル",
+  "m": "sandal",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-392",
+  "e": "びっくりする",
+  "k": "びっくりする",
+  "m": "to be surprised",
+  "pos": [
+   "vs-i"
+  ]
+ },
+ {
+  "id": "n4-393",
+  "e": "うまい",
+  "k": "うまい",
+  "m": "delicious; skillful; fortunate",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-394",
+  "e": "変える",
+  "k": "かえる",
+  "m": "to change, to alter, to vary",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-395",
+  "e": "講堂",
+  "k": "こうどう",
+  "m": "auditorium",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-396",
+  "e": "子",
+  "k": "こ",
+  "m": "child",
+  "pos": [
+   "n",
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-397",
+  "e": "沸かす",
+  "k": "わかす",
+  "m": "to boil",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-398",
+  "e": "レジ",
+  "k": "レジ",
+  "m": "register",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-399",
+  "e": "しばらく",
+  "k": "しばらく",
+  "m": "little while",
+  "pos": [
+   "adv",
+   "vs"
+  ]
+ },
+ {
+  "id": "n4-400",
+  "e": "特に",
+  "k": "とくに",
+  "m": "particularly",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-401",
+  "e": "空く",
+  "k": "あく",
+  "m": "to open, to become empty (vacant)",
+  "pos": [
+   "v5k",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-402",
+  "e": "計画",
+  "k": "けいかくする",
+  "m": "plan, project, schedule",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-403",
+  "e": "通り",
+  "k": "とおり",
+  "m": "~ Street, ~ Avenue",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-404",
+  "e": "下着",
+  "k": "したぎ",
+  "m": "underwear",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-405",
+  "e": "経済",
+  "k": "けいざい",
+  "m": "economics, finance, economy",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-406",
+  "e": "こう",
+  "k": "こう",
+  "m": "like this, this way",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-407",
+  "e": "是非",
+  "k": "ぜひ",
+  "m": "certainly, by all means; without fail",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-408",
+  "e": "裏",
+  "k": "うら",
+  "m": "reverse side, back",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-409",
+  "e": "為",
+  "k": "ため",
+  "m": "good, advantage, in order to",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-410",
+  "e": "おいでになる",
+  "k": "おいでになる",
+  "m": "(hon.) to be",
+  "pos": [
+   "exp",
+   "v5r"
+  ]
+ },
+ {
+  "id": "n4-411",
+  "e": "変わる",
+  "k": "かわる",
+  "m": "to change (v.i.), to be transformed, to vary",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-412",
+  "e": "以外",
+  "k": "いがい",
+  "m": "other than, with the exception of, excepting",
+  "pos": [
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-413",
+  "e": "済む",
+  "k": "すむ",
+  "m": "to finish, to end",
+  "pos": [
+   "v5m",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-414",
+  "e": "ハンバーグ",
+  "k": "ハンバーグ",
+  "m": "hamburger steak",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-415",
+  "e": "市",
+  "k": "し",
+  "m": "city",
+  "pos": [
+   "n",
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-416",
+  "e": "引き出し",
+  "k": "ひきだし",
+  "m": "drawer",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-417",
+  "e": "遊び",
+  "k": "あそび",
+  "m": "play",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-418",
+  "e": "支度",
+  "k": "したくする",
+  "m": "preparation",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-419",
+  "e": "～始める",
+  "k": "～はじめる",
+  "m": "to start doing ~",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-420",
+  "e": "見える",
+  "k": "みえる",
+  "m": "to be visible; -- polite verb meaning 来る (くる) --",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-421",
+  "e": "十分",
+  "k": "じゅうぶん",
+  "m": "enough",
+  "pos": [
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-422",
+  "e": "音",
+  "k": "おと",
+  "m": "sound, note",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-423",
+  "e": "きっと",
+  "k": "きっと",
+  "m": "surely, definitely, undoubtedly, certainly",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-424",
+  "e": "まず",
+  "k": "まず",
+  "m": "first (of all), to start with",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-425",
+  "e": "遠く",
+  "k": "とおく",
+  "m": "far away, distant",
+  "pos": [
+   "n",
+   "adv",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-426",
+  "e": "大体",
+  "k": "だいたい",
+  "m": "approximately; in most cases; in general; to begin with (same as もともと)",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-427",
+  "e": "折れる",
+  "k": "おれる",
+  "m": "to break, to be folded, to give in; to turn (a corner)",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-428",
+  "e": "正しい",
+  "k": "ただしい",
+  "m": "correct",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-429",
+  "e": "輸入",
+  "k": "ゆにゅう",
+  "m": "import",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-430",
+  "e": "返事",
+  "k": "へんじ",
+  "m": "reply, answer",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-431",
+  "e": "都",
+  "k": "と",
+  "m": "metropolitan",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-432",
+  "e": "産業",
+  "k": "さんぎょう",
+  "m": "industry",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-433",
+  "e": "伝える",
+  "k": "つたえる",
+  "m": "to convey (a message); to tell, to report",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-434",
+  "e": "お金持ち",
+  "k": "かねもち; おかねもち",
+  "m": "rich person",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-435",
+  "e": "説明",
+  "k": "せつめい",
+  "m": "explanation",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-436",
+  "e": "島",
+  "k": "しま",
+  "m": "island",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-437",
+  "e": "道具",
+  "k": "どうぐ",
+  "m": "tool",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-438",
+  "e": "滑る",
+  "k": "すべる",
+  "m": "to slide, to slip",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-439",
+  "e": "それほど",
+  "k": "それほど",
+  "m": "to that degree; extent",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-440",
+  "e": "以上",
+  "k": "いじょう",
+  "m": "more than; this is all",
+  "pos": [
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-441",
+  "e": "～まま",
+  "k": "～まま",
+  "m": "as it is",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-442",
+  "e": "特急",
+  "k": "とっきゅう",
+  "m": "limited express (train faster than an express)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-443",
+  "e": "プレゼント",
+  "k": "プレゼント",
+  "m": "present, gift",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-444",
+  "e": "～(に) よると",
+  "k": "～(に) よると",
+  "m": "according to ~",
+  "pos": []
+ },
+ {
+  "id": "n4-445",
+  "e": "妻",
+  "k": "つま",
+  "m": "wife (humble)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-446",
+  "e": "帰り",
+  "k": "かえり",
+  "m": "return, coming back",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-447",
+  "e": "具合",
+  "k": "ぐあい",
+  "m": "condition, state, health",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-448",
+  "e": "堅; 硬; 固い",
+  "k": "かたい",
+  "m": "solid, hard, firm",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-449",
+  "e": "駐車場",
+  "k": "ちゅうしゃじょう",
+  "m": "parking lot",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-450",
+  "e": "スーツ",
+  "k": "スーツ",
+  "m": "suit",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-451",
+  "e": "危険",
+  "k": "きけん",
+  "m": "danger, risk, hazard",
+  "pos": [
+   "n",
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-452",
+  "e": "髪",
+  "k": "かみ",
+  "m": "hair",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-453",
+  "e": "天気予報",
+  "k": "てんきよほう",
+  "m": "weather forecast",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-454",
+  "e": "彼女",
+  "k": "かのじょ",
+  "m": "girlfriend; she",
+  "pos": [
+   "pn"
+  ]
+ },
+ {
+  "id": "n4-455",
+  "e": "間",
+  "k": "あいだ",
+  "m": "space, interval",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-456",
+  "e": "卒業",
+  "k": "そつぎょう",
+  "m": "graduation",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-457",
+  "e": "それで",
+  "k": "それで",
+  "m": "and (conj.), thereupon, because of that",
+  "pos": [
+   "conj"
+  ]
+ },
+ {
+  "id": "n4-458",
+  "e": "枝",
+  "k": "えだ",
+  "m": "branch, twig",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-459",
+  "e": "専門",
+  "k": "せんもん",
+  "m": "major; speciality",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-460",
+  "e": "そろそろ",
+  "k": "そろそろ",
+  "m": "gradually, soon",
+  "pos": [
+   "adv",
+   "adv-to"
+  ]
+ },
+ {
+  "id": "n4-461",
+  "e": "送る",
+  "k": "おくる",
+  "m": "to send, to dispatch",
+  "pos": [
+   "v5r",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-462",
+  "e": "あげる",
+  "k": "あげる",
+  "m": "to give",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-463",
+  "e": "騒ぐ",
+  "k": "さわぐ",
+  "m": "to make noise, to clamor",
+  "pos": [
+   "v5g",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-464",
+  "e": "尋ねる",
+  "k": "たずねる",
+  "m": "to inquire (same as 質問する)",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-465",
+  "e": "放送",
+  "k": "ほうそうする",
+  "m": "broadcasting",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-466",
+  "e": "政治",
+  "k": "せいじ",
+  "m": "politics",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-467",
+  "e": "市民",
+  "k": "しみん",
+  "m": "citizen",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-468",
+  "e": "ファックス",
+  "k": "ファックス",
+  "m": "fax",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-469",
+  "e": "負ける",
+  "k": "まける",
+  "m": "to lose (a game) (v.i.), to be defeated",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-470",
+  "e": "指輪",
+  "k": "ゆびわ",
+  "m": "(finger) ring",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-471",
+  "e": "田舎",
+  "k": "いなか",
+  "m": "rural, countryside",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-472",
+  "e": "見つける",
+  "k": "みつける",
+  "m": "to discover, to find (v.t.)",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-473",
+  "e": "高校生",
+  "k": "こうこうせい",
+  "m": "high school student",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-474",
+  "e": "講義",
+  "k": "こうぎ",
+  "m": "a lecture",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-475",
+  "e": "そんなに",
+  "k": "そんなに",
+  "m": "so much, like that",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-476",
+  "e": "昼休み",
+  "k": "ひるやすみ",
+  "m": "lunch break, noon recess",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-477",
+  "e": "忘れ物",
+  "k": "わすれもの",
+  "m": "lost article, something forgotten",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-478",
+  "e": "下りる",
+  "k": "おりる",
+  "m": "to get down, to go; come down",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-479",
+  "e": "腕",
+  "k": "うで",
+  "m": "arm (in reference to body)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-480",
+  "e": "訳",
+  "k": "わけ",
+  "m": "reason; explanation",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-481",
+  "e": "承知",
+  "k": "しょうちする",
+  "m": "consent, acceptance",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-482",
+  "e": "日記",
+  "k": "にっき",
+  "m": "diary, journal",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-483",
+  "e": "高校; 高等学校",
+  "k": "こうこう; こうとうがっこう",
+  "m": "high school; senior high school",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-484",
+  "e": "似る",
+  "k": "にる",
+  "m": "to resemble, to be similar",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-485",
+  "e": "～おわる",
+  "k": "～おわる",
+  "m": "to finish doing ~",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-486",
+  "e": "暖房",
+  "k": "だんぼう",
+  "m": "heating",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-487",
+  "e": "留守",
+  "k": "るす",
+  "m": "absence; not at home",
+  "pos": [
+   "n",
+   "vs",
+   "vt",
+   "vi",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-488",
+  "e": "割合",
+  "k": "わりあい",
+  "m": "rate, ratio, percentage",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-489",
+  "e": "寺",
+  "k": "てら",
+  "m": "Buddhist temple",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-490",
+  "e": "慣れる",
+  "k": "なれる",
+  "m": "to grow accustomed to",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-491",
+  "e": "普通",
+  "k": "ふつう",
+  "m": "common; usual",
+  "pos": [
+   "adj-no",
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-492",
+  "e": "手伝う",
+  "k": "てつだう",
+  "m": "to help",
+  "pos": [
+   "v5u",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-493",
+  "e": "なるほど",
+  "k": "なるほど",
+  "m": "I see; I now understand",
+  "pos": [
+   "int"
+  ]
+ },
+ {
+  "id": "n4-494",
+  "e": "くださる",
+  "k": "くださる",
+  "m": "(hon.) to give, to confer",
+  "pos": [
+   "v5aru",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-495",
+  "e": "息子",
+  "k": "むすこ",
+  "m": "(humble) son",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-496",
+  "e": "お子さん",
+  "k": "おこさん",
+  "m": "(someone else's) child (polite)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-497",
+  "e": "会場",
+  "k": "かいじょう",
+  "m": "venue, meeting place",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-498",
+  "e": "笑う",
+  "k": "わらう",
+  "m": "to laugh, to smile",
+  "pos": [
+   "v5u",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-499",
+  "e": "運ぶ",
+  "k": "はこぶ",
+  "m": "to transport, to carry",
+  "pos": [
+   "v5b",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-500",
+  "e": "文学",
+  "k": "ぶんがく",
+  "m": "literature",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-501",
+  "e": "光",
+  "k": "ひかり",
+  "m": "light",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-502",
+  "e": "お見舞い",
+  "k": "おみまい",
+  "m": "calling on someone who is ill, visit",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-503",
+  "e": "席",
+  "k": "せき",
+  "m": "a seat",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-504",
+  "e": "～様",
+  "k": "～さま",
+  "m": "Mr., Mrs., Ms.",
+  "pos": [
+   "suf"
+  ]
+ },
+ {
+  "id": "n4-505",
+  "e": "ご存じ",
+  "k": "ごぞんじ",
+  "m": "knowing, acquaintance",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-506",
+  "e": "下る",
+  "k": "さがる",
+  "m": "to descend, to drop, to fall",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-507",
+  "e": "字",
+  "k": "じ",
+  "m": "letter; character",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-508",
+  "e": "アジア",
+  "k": "アジア",
+  "m": "Asia",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-509",
+  "e": "褒める",
+  "k": "ほめる",
+  "m": "to praise; to say nice things",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-510",
+  "e": "空く",
+  "k": "すく",
+  "m": "to be empty (in reference to people), to be less crowded",
+  "pos": [
+   "v5k",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-511",
+  "e": "あ",
+  "k": "あ",
+  "m": "Ah",
+  "pos": [
+   "int"
+  ]
+ },
+ {
+  "id": "n4-512",
+  "e": "最も",
+  "k": "もっとも",
+  "m": "most",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-513",
+  "e": "合う",
+  "k": "あう",
+  "m": "to fit, to match",
+  "pos": [
+   "v5u",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-514",
+  "e": "～代",
+  "k": "～だい",
+  "m": "~ age; period",
+  "pos": [
+   "n",
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-515",
+  "e": "最後",
+  "k": "さいご",
+  "m": "last, end",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-516",
+  "e": "値段",
+  "k": "ねだん",
+  "m": "price",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-517",
+  "e": "退院",
+  "k": "たいいんする",
+  "m": "leaving hospital",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-518",
+  "e": "展覧会",
+  "k": "てんらんかい",
+  "m": "exhibition",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-519",
+  "e": "久しぶり",
+  "k": "ひさしぶり",
+  "m": "it has been a long time; for the first time in a long time",
+  "pos": [
+   "adj-no",
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-520",
+  "e": "カーテン",
+  "k": "カーテン",
+  "m": "curtain",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-521",
+  "e": "汽車",
+  "k": "きしゃ",
+  "m": "train (steam)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-522",
+  "e": "遅れる",
+  "k": "おくれる",
+  "m": "to (be) become late",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-523",
+  "e": "見つかる",
+  "k": "みつかる",
+  "m": "to be found (v.i.), to be discovered",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-524",
+  "e": "召し上がる",
+  "k": "めしあがる",
+  "m": "-- honorific form of 食べる (たべる) and 飲む (のむ) --",
+  "pos": [
+   "v5r",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-525",
+  "e": "太る",
+  "k": "ふとる",
+  "m": "to gain weight",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-526",
+  "e": "注射",
+  "k": "ちゅうしゃ",
+  "m": "injection",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-527",
+  "e": "様",
+  "k": "よう",
+  "m": "way, manner, kind",
+  "pos": [
+   "n-suf",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-528",
+  "e": "～おき",
+  "k": "～おき",
+  "m": "after every ~",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-529",
+  "e": "最初",
+  "k": "さいしょ",
+  "m": "beginning, first",
+  "pos": [
+   "adj-no",
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-530",
+  "e": "御～",
+  "k": "ご～",
+  "m": "honorable ~",
+  "pos": [
+   "pref"
+  ]
+ },
+ {
+  "id": "n4-531",
+  "e": "安心",
+  "k": "あんしん",
+  "m": "peace of mind, relief",
+  "pos": [
+   "n",
+   "adj-na",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-532",
+  "e": "直る",
+  "k": "なおる",
+  "m": "to be fixed",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-533",
+  "e": "集める",
+  "k": "あつめる",
+  "m": "to collect, to gather (v.t.), to assemble",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-534",
+  "e": "直す",
+  "k": "なおす",
+  "m": "to correct (v.t.); to fix",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-535",
+  "e": "続く",
+  "k": "つづく",
+  "m": "to be continued",
+  "pos": [
+   "v5k",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-536",
+  "e": "先輩",
+  "k": "せんぱい",
+  "m": "senior members of a group",
+  "pos": [
+   "n",
+   "suf"
+  ]
+ },
+ {
+  "id": "n4-537",
+  "e": "約束",
+  "k": "やくそく",
+  "m": "arrangement, appointment, promise",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-538",
+  "e": "世話",
+  "k": "せわする",
+  "m": "looking after; to look after",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-539",
+  "e": "近所",
+  "k": "きんじょ",
+  "m": "neighborhood",
+  "pos": [
+   "n",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-540",
+  "e": "将来",
+  "k": "しょうらい",
+  "m": "(in the) future; prospects",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-541",
+  "e": "億",
+  "k": "おく",
+  "m": "hundred million",
+  "pos": [
+   "num"
+  ]
+ },
+ {
+  "id": "n4-542",
+  "e": "数学",
+  "k": "すうがく",
+  "m": "mathematics",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-543",
+  "e": "文化",
+  "k": "ぶんか",
+  "m": "culture",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-544",
+  "e": "払う",
+  "k": "はらう",
+  "m": "to pay",
+  "pos": [
+   "v5u",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-545",
+  "e": "習慣",
+  "k": "しゅうかん",
+  "m": "custom (in reference to culture)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-546",
+  "e": "焼ける",
+  "k": "やける",
+  "m": "to burn, to be roasted",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-547",
+  "e": "君",
+  "k": "きみ",
+  "m": "you (informal for men)",
+  "pos": [
+   "pn"
+  ]
+ },
+ {
+  "id": "n4-548",
+  "e": "冷える",
+  "k": "ひえる",
+  "m": "to grow cold, to cool down",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-549",
+  "e": "点く",
+  "k": "つく",
+  "m": "to be started, to be switched on",
+  "pos": [
+   "v5k",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-550",
+  "e": "この間",
+  "k": "このあいだ",
+  "m": "the other day, recently",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-551",
+  "e": "格好",
+  "k": "かっこう",
+  "m": "appearance, manner, shape, form, posture",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-552",
+  "e": "かまう",
+  "k": "かまう",
+  "m": "to mind, to care about, to be concerned about",
+  "pos": [
+   "v5u",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-553",
+  "e": "続ける",
+  "k": "つづける",
+  "m": "to continue, to keep up",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-554",
+  "e": "落す",
+  "k": "おとす",
+  "m": "to drop, to lose",
+  "pos": [
+   "v5s",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-555",
+  "e": "明日",
+  "k": "あす",
+  "m": "tomorrow",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-556",
+  "e": "出発",
+  "k": "しゅっぱつする",
+  "m": "departure",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-557",
+  "e": "拝見",
+  "k": "はいけんする",
+  "m": "(humble) (polite) seeing, look at",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-558",
+  "e": "割れる",
+  "k": "われる",
+  "m": "to break",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-559",
+  "e": "背中",
+  "k": "せなか",
+  "m": "back (of body)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-560",
+  "e": "新聞社",
+  "k": "しんぶんしゃ",
+  "m": "newspaper company",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-561",
+  "e": "いじめる",
+  "k": "いじめる",
+  "m": "to bully, to torment",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-562",
+  "e": "回る、回す",
+  "k": "まわる、まわす",
+  "m": "to go around, to revolve",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-563",
+  "e": "～君",
+  "k": "～くん",
+  "m": "Mr. (junior) ~, master ~",
+  "pos": [
+   "suf"
+  ]
+ },
+ {
+  "id": "n4-564",
+  "e": "おっしゃる",
+  "k": "おっしゃる",
+  "m": "-- honorific expression for いう --",
+  "pos": [
+   "v5aru",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-565",
+  "e": "眠い",
+  "k": "ねむい",
+  "m": "sleepy, drowsy",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-566",
+  "e": "濡れる",
+  "k": "ぬれる",
+  "m": "to get wet",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-567",
+  "e": "倒れる",
+  "k": "たおれる",
+  "m": "to collapse, to break down",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-568",
+  "e": "スーパー (マーケット)",
+  "k": "スーパー (マーケット)",
+  "m": "supermarket",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-569",
+  "e": "アクセサリー",
+  "k": "アクセサリー",
+  "m": "accessory",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-570",
+  "e": "考える",
+  "k": "かんがえる",
+  "m": "to think (about); to consider",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-571",
+  "e": "向かう",
+  "k": "むかう",
+  "m": "to face, to go towards",
+  "pos": [
+   "v5u",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-572",
+  "e": "自由",
+  "k": "じゆう",
+  "m": "freedom",
+  "pos": [
+   "n",
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-573",
+  "e": "仕方",
+  "k": "しかた",
+  "m": "way (of doing something)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-574",
+  "e": "首",
+  "k": "くび",
+  "m": "neck",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-575",
+  "e": "程",
+  "k": "ほど",
+  "m": "degree, extent",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-576",
+  "e": "代わり",
+  "k": "かわり",
+  "m": "substitute, replacement",
+  "pos": [
+   "n",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-577",
+  "e": "失敗",
+  "k": "しっぱい",
+  "m": "failure, mistake",
+  "pos": [
+   "n",
+   "vs",
+   "vt",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-578",
+  "e": "工業",
+  "k": "こうぎょう",
+  "m": "(manufacturing) industry",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-579",
+  "e": "移る",
+  "k": "うつる",
+  "m": "to move (from a house); to transfer (from a department); to shift",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-580",
+  "e": "スーツケース",
+  "k": "スーツケース",
+  "m": "suitcase",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-581",
+  "e": "ひげ",
+  "k": "ひげ",
+  "m": "beard",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-582",
+  "e": "研究室",
+  "k": "けんきゅうしつ",
+  "m": "the professor's office; laboratory",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-583",
+  "e": "工場",
+  "k": "こうじょう",
+  "m": "factory",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-584",
+  "e": "紹介",
+  "k": "しょうかい",
+  "m": "an introduction",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-585",
+  "e": "けれど; けれども",
+  "k": "けれど; けれども",
+  "m": "but, although",
+  "pos": [
+   "conj",
+   "prt"
+  ]
+ },
+ {
+  "id": "n4-586",
+  "e": "舟",
+  "k": "ふね",
+  "m": "ship, boat",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-587",
+  "e": "動く",
+  "k": "うごく",
+  "m": "to move",
+  "pos": [
+   "v5k",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-588",
+  "e": "～(に) ついて",
+  "k": "～(に) ついて",
+  "m": "about, concerning",
+  "pos": []
+ },
+ {
+  "id": "n4-589",
+  "e": "コンサート",
+  "k": "コンサート",
+  "m": "concert",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-590",
+  "e": "虫",
+  "k": "むし",
+  "m": "insect",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-591",
+  "e": "優しい",
+  "k": "やさしい",
+  "m": "kind (person), gentle (person), easy (problem)",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-592",
+  "e": "コンピュータ; コンピューター",
+  "k": "コンピュータ; コンピューター",
+  "m": "computer",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-593",
+  "e": "植える",
+  "k": "うえる",
+  "m": "to plant",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-594",
+  "e": "両方",
+  "k": "りょうほう",
+  "m": "both sides, both parties",
+  "pos": [
+   "n",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-595",
+  "e": "汚れる",
+  "k": "よごれる",
+  "m": "to become dirty",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-596",
+  "e": "水泳",
+  "k": "すいえい",
+  "m": "swimming",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-597",
+  "e": "経験",
+  "k": "けいけんする",
+  "m": "experience",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-598",
+  "e": "勝つ",
+  "k": "かつ",
+  "m": "to win",
+  "pos": [
+   "v5t",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-599",
+  "e": "砂",
+  "k": "すな",
+  "m": "sand",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-600",
+  "e": "警察",
+  "k": "けいさつ",
+  "m": "police; police station",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-601",
+  "e": "取り替える",
+  "k": "とりかえる",
+  "m": "to exchange, to replace",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-602",
+  "e": "急ぐ",
+  "k": "いそぐ",
+  "m": "to hurry, to be in a hurry, to rush",
+  "pos": [
+   "v5g",
+   "vi",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-603",
+  "e": "簡単",
+  "k": "かんたん",
+  "m": "simple",
+  "pos": [
+   "adj-na",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-604",
+  "e": "参る",
+  "k": "まいる",
+  "m": "humble expression for 行く and 来る",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-605",
+  "e": "全然",
+  "k": "ぜんぜん",
+  "m": "not at all; wholly, entirely",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-606",
+  "e": "特別",
+  "k": "とくべつ",
+  "m": "special",
+  "pos": [
+   "adj-na",
+   "adj-no",
+   "adv",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-607",
+  "e": "復習",
+  "k": "ふくしゅう",
+  "m": "review (of lessons), revision",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-608",
+  "e": "間に合う",
+  "k": "まにあう",
+  "m": "to be in time for",
+  "pos": [
+   "v5u",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-609",
+  "e": "役に立つ",
+  "k": "やくにたつ",
+  "m": "to be helpful, to be useful",
+  "pos": [
+   "exp",
+   "v5t"
+  ]
+ },
+ {
+  "id": "n4-610",
+  "e": "もうすぐ",
+  "k": "もうすぐ",
+  "m": "very soon; in a few moments; days",
+  "pos": [
+   "exp",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-611",
+  "e": "真中",
+  "k": "まんなか",
+  "m": "middle, center",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-612",
+  "e": "戻る",
+  "k": "もどる",
+  "m": "to return (v.i.); to come back",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-613",
+  "e": "研究",
+  "k": "けんきゅう",
+  "m": "study, research, investigation",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-614",
+  "e": "ケーキ",
+  "k": "ケーキ",
+  "m": "cake",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-615",
+  "e": "草",
+  "k": "くさ",
+  "m": "grass",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-616",
+  "e": "込む",
+  "k": "こむ",
+  "m": "to be crowded",
+  "pos": [
+   "v5m",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-617",
+  "e": "この頃",
+  "k": "このごろ",
+  "m": "these days, nowadays",
+  "pos": [
+   "adv",
+   "n"
+  ]
+ },
+ {
+  "id": "n4-618",
+  "e": "訪ねる",
+  "k": "たずねる",
+  "m": "to visit",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-619",
+  "e": "下げる",
+  "k": "さげる",
+  "m": "to lower (v.t.); to hang",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-620",
+  "e": "花見",
+  "k": "はなみ",
+  "m": "cherry-blossom viewing",
+  "pos": [
+   "n",
+   "vs"
+  ]
+ },
+ {
+  "id": "n4-621",
+  "e": "途中",
+  "k": "とちゅう",
+  "m": "on the way, midway",
+  "pos": [
+   "n",
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-622",
+  "e": "入院",
+  "k": "にゅういんする",
+  "m": "hospitalization",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-623",
+  "e": "乗り換える",
+  "k": "のりかえる",
+  "m": "to transfer (trains), to change (bus, train, etc.)",
+  "pos": [
+   "v1",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-624",
+  "e": "別れる",
+  "k": "わかれる",
+  "m": "to part from, to separate",
+  "pos": [
+   "v1",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-625",
+  "e": "～町",
+  "k": "～ちょう",
+  "m": "the town of ~",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-626",
+  "e": "安全",
+  "k": "あんぜん",
+  "m": "safety, security",
+  "pos": [
+   "n",
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-627",
+  "e": "看護婦",
+  "k": "かんごふ",
+  "m": "(female) nurse",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-628",
+  "e": "見物",
+  "k": "けんぶつ",
+  "m": "sightseeing",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-629",
+  "e": "相談",
+  "k": "そうだんする",
+  "m": "consultation",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-630",
+  "e": "ガソリンスタンド",
+  "k": "ガソリンスタンド",
+  "m": "gas station, service station",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-631",
+  "e": "テニス",
+  "k": "テニス",
+  "m": "tennis",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-632",
+  "e": "眠る",
+  "k": "ねむる",
+  "m": "to sleep",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-633",
+  "e": "上がる",
+  "k": "あがる",
+  "m": "to rise, to go up",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-634",
+  "e": "翻訳",
+  "k": "ほんやく",
+  "m": "translation",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-635",
+  "e": "食事",
+  "k": "しょくじする",
+  "m": "meal",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-636",
+  "e": "お陰",
+  "k": "おかげ",
+  "m": "thanks or owing to",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-637",
+  "e": "娘",
+  "k": "むすめ",
+  "m": "daughter (humble)",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-638",
+  "e": "湯",
+  "k": "ゆ",
+  "m": "hot water",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-639",
+  "e": "競争",
+  "k": "きょうそう",
+  "m": "competition, contest",
+  "pos": [
+   "n",
+   "vs",
+   "vt",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-640",
+  "e": "会議",
+  "k": "かいぎ",
+  "m": "business meeting; conference",
+  "pos": [
+   "n",
+   "vs",
+   "vi",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-641",
+  "e": "湖",
+  "k": "みずうみ",
+  "m": "lake",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-642",
+  "e": "集まる",
+  "k": "あつまる",
+  "m": "to gather (v.i.), to collect",
+  "pos": [
+   "v5r",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-643",
+  "e": "～にくい",
+  "k": "～にくい",
+  "m": "difficult to do ~",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-644",
+  "e": "生活",
+  "k": "せいかつする",
+  "m": "living, life; to live",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-645",
+  "e": "糸",
+  "k": "いと",
+  "m": "thread",
+  "pos": [
+   "n",
+   "n-suf"
+  ]
+ },
+ {
+  "id": "n4-646",
+  "e": "関係",
+  "k": "かんけい",
+  "m": "relation(ship), connection",
+  "pos": [
+   "n",
+   "vs",
+   "vi"
+  ]
+ },
+ {
+  "id": "n4-647",
+  "e": "ピアノ",
+  "k": "ピアノ",
+  "m": "piano",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-648",
+  "e": "～目",
+  "k": "～め",
+  "m": "number ~ sequence, ~nd; ~th",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-649",
+  "e": "番組",
+  "k": "ばんぐみ",
+  "m": "broadcast program",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-650",
+  "e": "急",
+  "k": "きゅう",
+  "m": "urgent, sudden; steep",
+  "pos": [
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-651",
+  "e": "棚",
+  "k": "たな",
+  "m": "shelves, rack",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-652",
+  "e": "木綿",
+  "k": "もめん",
+  "m": "cotton",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-653",
+  "e": "輸出",
+  "k": "ゆしゅつする",
+  "m": "export",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-654",
+  "e": "タイプ",
+  "k": "タイプ",
+  "m": "type, style",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-655",
+  "e": "すり",
+  "k": "すり",
+  "m": "pickpocket",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ]
+ },
+ {
+  "id": "n4-656",
+  "e": "嬉しい",
+  "k": "うれしい",
+  "m": "to be happy; to be glad",
+  "pos": [
+   "adj-i"
+  ]
+ },
+ {
+  "id": "n4-657",
+  "e": "アルコール",
+  "k": "アルコール",
+  "m": "alcohol",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-658",
+  "e": "ソフト",
+  "k": "ソフト",
+  "m": "soft; soft hat; software",
+  "pos": [
+   "adj-na",
+   "adj-no"
+  ]
+ },
+ {
+  "id": "n4-659",
+  "e": "神社",
+  "k": "じんじゃ",
+  "m": "Shinto shrine",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-660",
+  "e": "大分",
+  "k": "だいぶ",
+  "m": "fairly well, to a large extent, considerably, pretty much",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-661",
+  "e": "楽しみ",
+  "k": "たのしみ",
+  "m": "pleasure, joy",
+  "pos": [
+   "n",
+   "adj-na"
+  ]
+ },
+ {
+  "id": "n4-662",
+  "e": "趣味",
+  "k": "しゅみ",
+  "m": "hobby; pastime",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-663",
+  "e": "電報",
+  "k": "でんぽう",
+  "m": "telegram",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-664",
+  "e": "家内",
+  "k": "かない",
+  "m": "(one's own) wife",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-665",
+  "e": "指",
+  "k": "ゆび",
+  "m": "finger",
+  "pos": [
+   "n"
+  ]
+ },
+ {
+  "id": "n4-666",
+  "e": "これから",
+  "k": "これから",
+  "m": "from now on, after this",
+  "pos": [
+   "exp"
+  ]
+ },
+ {
+  "id": "n4-667",
+  "e": "たまに",
+  "k": "たまに",
+  "m": "occasionally",
+  "pos": [
+   "adv"
+  ]
+ },
+ {
+  "id": "n4-668",
+  "e": "社会",
+  "k": "しゃかい",
+  "m": "society",
+  "pos": [
+   "n"
+  ]
+ }
+]
