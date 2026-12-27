@@ -447,6 +447,25 @@
     updateScore();
   });
 
+  tableBody.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" || e.isComposing) return;
+    const input = e.target;
+    if (!input.classList || !input.classList.contains("cell-input")) return;
+
+    e.preventDefault();
+    const inputs = Array.from(tableBody.querySelectorAll(".cell-input"));
+    const idx = inputs.indexOf(input);
+    const nextEmpty =
+      inputs.slice(idx + 1).find((el) => !el.value.trim()) ||
+      inputs.slice(0, idx).find((el) => !el.value.trim()) ||
+      inputs[idx + 1];
+
+    if (nextEmpty) {
+      nextEmpty.focus();
+      nextEmpty.scrollIntoView({ block: "nearest", inline: "nearest" });
+    }
+  });
+
   tableBody.addEventListener("focusout", (e) => {
     const input = e.target;
     if (!input.classList || !input.classList.contains("cell-input")) return;
