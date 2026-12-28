@@ -21,8 +21,22 @@
   box-sizing: border-box;
 }
 
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  overflow: hidden;
+}
+
 body {
   margin: 0;
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100dvh;
+  display: flex;
+  flex-direction: column;
   font-family: "Inter", "Noto Sans JP", "Noto Sans Devanagari", system-ui, sans-serif;
   background: var(--bg);
   color: var(--text);
@@ -30,13 +44,24 @@ body {
 }
 
 .container {
+  width: 100%;
   max-width: 100%;
   margin: 0 auto;
   padding: 0 12px;
 }
 
+main.container {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-bottom: 6px;
+}
+
 /* Header */
 .app-header {
+  flex: 0 0 auto;
   background: var(--surface);
   border-bottom: 1px solid var(--border);
   padding: 6px 0;
@@ -110,6 +135,7 @@ body {
 
 /* 4 JLPT Tabs */
 .level-tabs {
+  flex: 0 0 auto;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 6px;
@@ -158,6 +184,7 @@ body {
 
 /* Info Banner */
 .info-banner {
+  flex: 0 0 auto;
   margin-top: 8px;
   padding: 4px 10px;
   background: #fffbeb;
@@ -176,6 +203,7 @@ body {
 
 /* Controls */
 .controls-bar {
+  flex: 0 0 auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -203,7 +231,9 @@ body {
 }
 
 .search-input {
-  min-width: 240px;
+  min-width: 0;
+  flex: 1 1 180px;
+  max-width: 100%;
 }
 
 .toggle-label {
@@ -271,16 +301,22 @@ body {
 
 /* Table Card */
 .table-card {
+  flex: 1 1 auto;
+  min-height: 0;
   margin-top: 8px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 
 .table-scroll {
-  overflow: visible;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
 }
 
 .practice-table {
@@ -291,10 +327,10 @@ body {
 
 .practice-table th,
 .practice-table td {
-  padding: 6px 4px;
+  padding: 4px 4px;
   border-bottom: 1px solid var(--border);
   text-align: left;
-  vertical-align: top;
+  vertical-align: middle;
 }
 
 .practice-table thead th {
@@ -355,7 +391,7 @@ body {
 
 .pos-badge {
   display: inline-block;
-  margin-top: 4px;
+  margin-top: 2px;
   padding: 2px 8px;
   border-radius: 999px;
   font-size: 0.72rem;
@@ -395,14 +431,18 @@ body {
 }
 
 .answer-hint {
-  display: block;
-  margin-top: 4px;
-  font-size: 0.76rem;
+  display: none;
+  margin-top: 2px;
+  font-size: 0.72rem;
   color: var(--text-muted);
-  min-height: 16px;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .answer-hint.revealed {
+  display: block;
   color: var(--primary);
   font-weight: 600;
 }
@@ -452,12 +492,13 @@ body {
 }
 
 .pagination-bar {
+  flex: 0 0 auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 12px 16px;
+  gap: 8px;
+  padding: 6px 12px;
   border-top: 1px solid var(--border);
   background: var(--surface-alt);
 }
@@ -479,10 +520,16 @@ body {
 }
 
 .app-footer {
-  margin: 24px 0 36px;
-  font-size: 0.84rem;
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 2px 0 4px;
+  font-size: 0.7rem;
   color: var(--text-muted);
   text-align: center;
+}
+
+.app-footer p {
+  margin: 0;
 }
 
 @media (max-width: 768px) {

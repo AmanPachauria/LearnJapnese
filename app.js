@@ -138,7 +138,71 @@
     return converted;
   }
 
+  let syncingPageSize = false;
+  const revealedHints = new Set();
+
+  function revealKey(wordId, field) {
+    return `${state.mode}:${wordId}:${field}`;
+  }
+
+  function restoreRevealedHints() {
+    tableBody.querySelectorAll(".cell-input").forEach((input) => {
+      if (!revealedHints.has(revealKey(input.dataset.wordId, input.dataset.field))) return;
+      const hint = tableBody.querySelector(
+        `[data-hint-for="${input.dataset.wordId}:${input.dataset.field}"]`
+      );
+      if (!hint) return;
+      hint.textContent = input.dataset.expected;
+      hint.classList.add("revealed");
+    });
+  }
+
   function renderTable() {
+    renderTableRows();
+    if (!syncingPageSize) syncPageSizeToWindow();
+  }
+
+  function tableOverflows(scrollEl) {
+    const table = scrollEl.querySelector(".practice-table");
+    return table ? table.getBoundingClientRect().height > scrollEl.clientHeight + 1 : false;
+  }
+
+  function setPageSize(nextSize, startIdx) {
+    state.pageSize = Math.max(1, nextSize);
+    state.page = Math.max(1, Math.floor(startIdx / state.pageSize) + 1);
+    renderTableRows();
+  }
+
+  function syncPageSizeToWindow() {
+    const scrollEl = document.querySelector(".table-scroll");
+    if (!scrollEl || scrollEl.clientHeight < 40) return;
+    if (!tableBody.querySelector("tr[data-word-id]")) return;
+
+    syncingPageSize = true;
+    try {
+      const wordCount = getFilteredWords().length;
+      let startIdx = (state.page - 1) * state.pageSize;
+
+      for (let guard = 0; guard < 40 && state.pageSize > 1 && tableOverflows(scrollEl); guard += 1) {
+        setPageSize(state.pageSize - 1, startIdx);
+      }
+
+      for (let guard = 0; guard < 40 && state.pageSize < wordCount; guard += 1) {
+        const previousSize = state.pageSize;
+        setPageSize(previousSize + 1, startIdx);
+        if (tableOverflows(scrollEl)) {
+          setPageSize(previousSize, startIdx);
+          break;
+        }
+      }
+
+      if (state.pageSize > wordCount && wordCount > 0) setPageSize(wordCount, startIdx);
+    } finally {
+      syncingPageSize = false;
+    }
+  }
+
+  function renderTableRows() {
     const words = getFilteredWords();
 
     if (state.mode === "forward") {
@@ -247,6 +311,7 @@
     tableBody.querySelectorAll(".cell-input").forEach((input) => {
       if (input.value.trim()) checkInput(input, false);
     });
+    restoreRevealedHints();
     updateScore();
   }
 
@@ -364,10 +429,12 @@
         `[data-hint-for="${input.dataset.wordId}:${input.dataset.field}"]`
       );
       if (hint) {
+        revealedHints.add(revealKey(input.dataset.wordId, input.dataset.field));
         hint.textContent = input.dataset.expected;
         hint.classList.add("revealed");
       }
     });
+    if (!syncingPageSize) syncPageSizeToWindow();
   }
 
   // Event Listeners
@@ -490,7 +557,10 @@
   });
 
   revealAllBtn.addEventListener("click", () => {
+    syncingPageSize = true;
     tableBody.querySelectorAll("tr[data-word-id]").forEach((row) => revealRow(row));
+    syncingPageSize = false;
+    syncPageSizeToWindow();
   });
 
   resetAllBtn.addEventListener("click", () => {
@@ -501,13 +571,27 @@
       const key = getInputKey(input.dataset.wordId, input.dataset.field);
       delete state.answers[key];
     });
+    tableBody.querySelectorAll(".cell-input").forEach((input) => {
+      revealedHints.delete(revealKey(input.dataset.wordId, input.dataset.field));
+    });
     tableBody.querySelectorAll(".answer-hint").forEach((hint) => {
       hint.textContent = "";
       hint.classList.remove("revealed");
     });
     saveAnswers();
     updateScore();
+    syncPageSizeToWindow();
   });
+
+  let resizeTimer = 0;
+  window.addEventListener("resize", () => {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(() => renderTable(), 80);
+  });
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => renderTable());
+  }
 
   // Initial render
   updateTabCounts();
