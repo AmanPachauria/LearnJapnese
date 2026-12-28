@@ -1,5 +1,12 @@
 (function () {
   const STORAGE_KEY = "nihongo_table_answers_v2";
+  const BOOKMARKS_KEY = "nihongo_table_bookmarks_v1";
+  const BOOKMARKS_TAB = "bookmarks";
+
+  const wordsById = new Map();
+  Object.values(window.JLPT_DATA).forEach((list) => {
+    list.forEach((word) => wordsById.set(word.id, word));
+  });
 
   const state = {
     level: "N5",
@@ -9,7 +16,9 @@
     romajiEnabled: true,
     page: 1,
     pageSize: 25,
-    answers: loadSavedAnswers()
+    answers: loadSavedAnswers(),
+    bookmarks: loadBookmarks(), // word ids, newest first
+    bookmarkView: "read" // "read" | "practice"
   };
 
   // DOM references
@@ -26,10 +35,18 @@
   const paginationInfo = document.getElementById("pagination-info");
   const prevPageBtn = document.getElementById("prev-page-btn");
   const nextPageBtn = document.getElementById("next-page-btn");
+  const bookmarkViewBtn = document.getElementById("bookmark-view-btn");
+  const romajiLabel = romajiToggle.closest(".toggle-label");
 
   function updateTabCounts() {
     tabButtons.forEach((btn) => {
       const lvl = btn.dataset.level;
+      if (lvl === BOOKMARKS_TAB) {
+        const count = state.bookmarks.length;
+        const sub = btn.querySelector(".tab-sub");
+        if (sub) sub.textContent = `${count} saved ${count === 1 ? "word" : "words"}`;
+        return;
+      }
       const list = window.JLPT_DATA[lvl] || [];
       const verbCount = list.filter((w) => w.pos === "Verb").length;
       const sub = btn.querySelector(".tab-sub");
@@ -55,12 +72,120 @@
     }
   }
 
+  function loadBookmarks() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(BOOKMARKS_KEY) || "[]");
+      if (!Array.isArray(saved)) return [];
+      return [...new Set(saved)].filter((id) => wordsById.has(id));
+    } catch {
+      return [];
+    }
+  }
+
+  function saveBookmarks() {
+    try {
+      localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(state.bookmarks));
+    } catch {
+      // Ignore storage quota errors
+    }
+  }
+
+  function isBookmarked(wordId) {
+    return state.bookmarks.includes(wordId);
+  }
+
+  function isReadingBookmarks() {
+    return state.level === BOOKMARKS_TAB && state.bookmarkView === "read";
+  }
+
+  function toggleBookmark(wordId, btn) {
+    if (isBookmarked(wordId)) {
+      state.bookmarks = state.bookmarks.filter((id) => id !== wordId);
+    } else {
+      state.bookmarks.unshift(wordId);
+    }
+    saveBookmarks();
+    updateTabCounts();
+
+    if (state.level === BOOKMARKS_TAB) {
+      renderTable();
+      return;
+    }
+    const cell = btn.parentElement;
+    const hadFocus = document.activeElement === btn;
+    btn.outerHTML = renderBookmarkButton(wordId);
+    if (hadFocus) cell.querySelector(".bookmark-btn").focus();
+  }
+
+  function renderBookmarkButton(wordId) {
+    const saved = isBookmarked(wordId);
+    const label = saved ? "Remove bookmark" : "Bookmark this word";
+    return `
+      <button
+        type="button"
+        class="bookmark-btn${saved ? " saved" : ""}"
+        data-action="bookmark"
+        aria-pressed="${saved}"
+        aria-label="${label}"
+        title="${label}"
+      >
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z" />
+        </svg>
+      </button>
+    `;
+  }
+
+  function renderNumberCell(word, rowNum) {
+    return `
+      <td class="row-number">
+        <div>${rowNum}</div>
+        ${renderBookmarkButton(word.id)}
+      </td>
+    `;
+  }
+
+  function renderBadges(word) {
+    const levelBadge =
+      state.level === BOOKMARKS_TAB
+        ? `<span class="level-badge">${word.id.split("-")[0].toUpperCase()}</span>`
+        : "";
+    return `<span class="pos-badge">${word.pos}</span>${levelBadge}`;
+  }
+
+  function renderReadingCell(kanji, kana) {
+    if (!kanji) return `<td class="no-form" title="This word has no tense form">—</td>`;
+    return `
+      <td class="reading-cell">
+        <div class="reading-kanji">${escapeHtml(kanji)}</div>
+        ${kana && kana !== kanji ? `<div class="reading-kana">${escapeHtml(kana)}</div>` : ""}
+      </td>
+    `;
+  }
+
+  function updateViewControls() {
+    const onBookmarks = state.level === BOOKMARKS_TAB;
+    const reading = isReadingBookmarks();
+    document.querySelector(".controls-bar").classList.toggle("reading-mode", reading);
+    document.getElementById("practice-table").classList.toggle("reading-table", reading);
+    bookmarkViewBtn.hidden = !onBookmarks || state.bookmarks.length === 0;
+    bookmarkViewBtn.textContent = reading ? "Practice Bookmarks" : "Read Bookmarks";
+    scoreDisplay.hidden = reading;
+    revealAllBtn.hidden = reading;
+    resetAllBtn.hidden = reading;
+    romajiLabel.hidden = reading;
+    modeButtons.forEach((b) => b.classList.toggle("active", !reading && b.dataset.mode === state.mode));
+  }
+
   function normalizeText(value) {
     return (value || "").trim().toLowerCase().replace(/\s+/g, " ");
   }
 
   function getFilteredWords() {
-    const words = window.JLPT_DATA[state.level] || [];
+    const words =
+      state.level === BOOKMARKS_TAB
+        ? state.bookmarks.map((id) => wordsById.get(id)).filter(Boolean)
+        : window.JLPT_DATA[state.level] || [];
     const q = normalizeText(state.search);
     const qFuzzy = window.HindiHelper ? window.HindiHelper.fuzzyKey(q) : "";
 
@@ -145,6 +270,41 @@
     return `${state.mode}:${wordId}:${field}`;
   }
 
+  function revealFieldsForWord(word) {
+    if (state.mode === "forward") {
+      return ["baseKanji", "baseKana", "presentKanji", "presentKana", "pastKanji"].filter((f) => word[f]);
+    }
+    return ["english", "hindi"].filter((f) => word[f]);
+  }
+
+  function isWordRevealed(word) {
+    const fields = revealFieldsForWord(word);
+    if (!fields.length) return false;
+    return fields.every((field) => revealedHints.has(revealKey(word.id, field)));
+  }
+
+  function renderRevealButton(word) {
+    const shown = isWordRevealed(word);
+    const label = shown ? "Hide" : "Show";
+    const title = shown ? "Hide answers" : "Show answers";
+    return `
+      <button
+        class="icon-btn"
+        data-action="toggle-reveal-row"
+        title="${title}"
+        aria-pressed="${shown}"
+      >${label}</button>
+    `;
+  }
+
+  function setRevealButton(row, shown) {
+    const btn = row.querySelector('[data-action="toggle-reveal-row"]');
+    if (!btn) return;
+    btn.textContent = shown ? "Hide" : "Show";
+    btn.title = shown ? "Hide answers" : "Show answers";
+    btn.setAttribute("aria-pressed", String(shown));
+  }
+
   function restoreRevealedHints() {
     tableBody.querySelectorAll(".cell-input").forEach((input) => {
       if (!revealedHints.has(revealKey(input.dataset.wordId, input.dataset.field))) return;
@@ -204,8 +364,22 @@
 
   function renderTableRows() {
     const words = getFilteredWords();
+    const reading = isReadingBookmarks();
+    updateViewControls();
 
-    if (state.mode === "forward") {
+    if (reading) {
+      tableHead.innerHTML = `
+        <tr>
+          <th class="col-number">No.</th>
+          <th>Hindi &amp; English</th>
+          <th>Base</th>
+          <th>Present</th>
+          <th>Past</th>
+          <th>Future</th>
+          <th>Actions</th>
+        </tr>
+      `;
+    } else if (state.mode === "forward") {
       tableHead.innerHTML = `
         <tr>
           <th class="col-number">No.</th>
@@ -231,11 +405,17 @@
     }
 
     if (words.length === 0) {
-      const colSpan = state.mode === "forward" ? 8 : 5;
+      const colSpan = reading ? 7 : state.mode === "forward" ? 8 : 5;
+      let message = `No words match your current filter in <strong>JLPT ${state.level}</strong>.`;
+      if (state.level === BOOKMARKS_TAB) {
+        message = state.bookmarks.length
+          ? "No bookmarked words match your current filter."
+          : "No bookmarks yet. Click the bookmark icon under a word's number to save it here.";
+      }
       tableBody.innerHTML = `
         <tr>
           <td colspan="${colSpan}" class="empty-state">
-            No words match your current filter in <strong>JLPT ${state.level}</strong>.
+            ${message}
           </td>
         </tr>
       `;
@@ -258,14 +438,35 @@
     tableBody.innerHTML = pageWords
       .map((word, index) => {
         const rowNum = startIdx + index + 1;
-        if (state.mode === "forward") {
+        if (reading) {
           return `
             <tr data-word-id="${word.id}">
-              <td class="row-number">${rowNum}</td>
+              ${renderNumberCell(word, rowNum)}
               <td>
                 <div class="word-hindi">${word.hindi}</div>
                 <div class="word-english">${escapeHtml(word.english)}</div>
-                <span class="pos-badge">${word.pos}</span>
+                ${renderBadges(word)}
+              </td>
+              ${renderReadingCell(word.baseKanji, word.baseKana)}
+              ${renderReadingCell(word.presentKanji, word.presentKana)}
+              ${renderReadingCell(word.pastKanji, word.pastKana)}
+              ${renderReadingCell(word.futureKanji, word.futureKana)}
+              <td>
+                <div class="row-actions">
+                  <button class="icon-btn" data-action="speak" data-text="${word.presentKanji}" title="Listen">🔊</button>
+                </div>
+              </td>
+            </tr>
+          `;
+        }
+        if (state.mode === "forward") {
+          return `
+            <tr data-word-id="${word.id}">
+              ${renderNumberCell(word, rowNum)}
+              <td>
+                <div class="word-hindi">${word.hindi}</div>
+                <div class="word-english">${escapeHtml(word.english)}</div>
+                ${renderBadges(word)}
               </td>
               ${renderInputCell(word.id, "baseKanji", word.baseKanji, "Kanji...", false)}
               ${renderInputCell(word.id, "baseKana", word.baseKana, "Kana...", true)}
@@ -275,7 +476,7 @@
               <td>
                 <div class="row-actions">
                   <button class="icon-btn" data-action="speak" data-text="${word.presentKanji}" title="Listen">🔊</button>
-                  <button class="icon-btn" data-action="reveal-row" title="Show answers">Show</button>
+                  ${renderRevealButton(word)}
                 </div>
               </td>
             </tr>
@@ -285,18 +486,18 @@
         // Reverse mode: Japanese -> English & Hindi
         return `
           <tr data-word-id="${word.id}">
-            <td class="row-number">${rowNum}</td>
+            ${renderNumberCell(word, rowNum)}
             <td>
               <div class="word-jp-main">${word.baseKanji}</div>
               ${word.pastKanji ? `<div class="word-jp-kana">Present: ${word.presentKanji} · Past: ${word.pastKanji} · Future: ${word.futureKanji}</div>` : ""}
-              <span class="pos-badge">${word.pos}</span>
+              ${renderBadges(word)}
             </td>
             ${renderInputCell(word.id, "english", word.english, "English meaning...", false)}
             ${renderInputCell(word.id, "hindi", word.hindi, "हिंदी अर्थ...", false)}
             <td>
               <div class="row-actions">
                 <button class="icon-btn" data-action="speak" data-text="${word.presentKanji}" title="Listen">🔊</button>
-                <button class="icon-btn" data-action="reveal-row" title="Show answers">Show</button>
+                ${renderRevealButton(word)}
               </div>
             </td>
           </tr>
@@ -430,7 +631,30 @@
         hint.classList.add("revealed");
       }
     });
+    setRevealButton(row, true);
     if (!syncingPageSize) syncPageSizeToWindow();
+  }
+
+  function hideRow(row) {
+    row.querySelectorAll(".cell-input").forEach((input) => {
+      revealedHints.delete(revealKey(input.dataset.wordId, input.dataset.field));
+      const hint = row.querySelector(
+        `[data-hint-for="${input.dataset.wordId}:${input.dataset.field}"]`
+      );
+      if (hint) {
+        hint.textContent = "";
+        hint.classList.remove("revealed");
+      }
+    });
+    setRevealButton(row, false);
+    if (!syncingPageSize) syncPageSizeToWindow();
+  }
+
+  function toggleRevealRow(row) {
+    const btn = row.querySelector('[data-action="toggle-reveal-row"]');
+    const isShown = btn?.getAttribute("aria-pressed") === "true";
+    if (isShown) hideRow(row);
+    else revealRow(row);
   }
 
   // Event Listeners
@@ -443,6 +667,7 @@
       btn.classList.add("active");
       btn.setAttribute("aria-selected", "true");
       state.level = btn.dataset.level;
+      if (state.level === BOOKMARKS_TAB) state.bookmarkView = "read";
       state.page = 1;
       renderTable();
     });
@@ -450,11 +675,15 @@
 
   modeButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      modeButtons.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
       state.mode = btn.dataset.mode;
+      if (state.level === BOOKMARKS_TAB) state.bookmarkView = "practice";
       renderTable();
     });
+  });
+
+  bookmarkViewBtn.addEventListener("click", () => {
+    state.bookmarkView = state.bookmarkView === "read" ? "practice" : "read";
+    renderTable();
   });
 
   searchInput.addEventListener("input", (e) => {
@@ -547,8 +776,10 @@
 
     if (action === "speak") {
       speakJapanese(btn.dataset.text);
-    } else if (action === "reveal-row" && row) {
-      revealRow(row);
+    } else if (action === "toggle-reveal-row" && row) {
+      toggleRevealRow(row);
+    } else if (action === "bookmark" && row) {
+      toggleBookmark(row.dataset.wordId, btn);
     }
   });
 
@@ -574,6 +805,7 @@
       hint.textContent = "";
       hint.classList.remove("revealed");
     });
+    tableBody.querySelectorAll("tr[data-word-id]").forEach((row) => setRevealButton(row, false));
     saveAnswers();
     updateScore();
     syncPageSizeToWindow();

@@ -21,6 +21,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html,
 body {
   width: 100%;
@@ -133,11 +137,11 @@ main.container {
   box-shadow: 0 2px 6px rgba(79, 70, 229, 0.25);
 }
 
-/* 4 JLPT Tabs */
+/* 4 JLPT Tabs and Bookmarks */
 .level-tabs {
   flex: 0 0 auto;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 6px;
   margin-top: 8px;
 }
@@ -182,6 +186,20 @@ main.container {
   color: var(--text-muted);
 }
 
+.tab-bookmarks .tab-title,
+.tab-bookmarks.active .tab-title {
+  color: #b45309;
+}
+
+.tab-bookmarks:hover {
+  border-color: #fcd34d;
+}
+
+.tab-bookmarks.active {
+  border-color: #d97706;
+  background: #fffbeb;
+}
+
 /* Info Banner */
 .info-banner {
   flex: 0 0 auto;
@@ -218,6 +236,15 @@ main.container {
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
+}
+
+.controls-bar.reading-mode .controls-left {
+  flex: 1 1 320px;
+  flex-wrap: nowrap;
+}
+
+.controls-bar.reading-mode .search-input {
+  max-width: 360px;
 }
 
 .search-input,
@@ -351,7 +378,7 @@ main.container {
 }
 
 .col-number {
-  width: 36px;
+  width: 44px;
   text-align: center !important;
 }
 
@@ -398,6 +425,68 @@ main.container {
   font-weight: 600;
   background: var(--primary-soft);
   color: var(--primary);
+}
+
+.level-badge {
+  display: inline-block;
+  margin: 2px 0 0 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.bookmark-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+  padding: 3px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.bookmark-btn svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.bookmark-btn:hover,
+.bookmark-btn:focus-visible {
+  color: #b45309;
+  background: #fffbeb;
+  border-color: #fcd34d;
+  outline: none;
+}
+
+.bookmark-btn.saved {
+  color: #d97706;
+}
+
+.bookmark-btn.saved svg {
+  fill: currentColor;
+}
+
+.reading-cell {
+  font-family: "Noto Sans JP", sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.reading-kanji {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.reading-kana {
+  font-size: 0.82rem;
+  color: var(--text-muted);
 }
 
 /* Practice Inputs */
@@ -534,10 +623,38 @@ main.container {
 
 @media (max-width: 768px) {
   .level-tabs {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .tab-btn {
+    white-space: normal;
+    text-align: center;
+    padding: 4px 2px;
+    line-height: 1.25;
+  }
+  .tab-title {
+    font-size: 0.72rem;
+  }
+  .tab-sub {
+    font-size: 0.6rem;
   }
   .search-input {
     width: 100%;
     min-width: 0;
+  }
+  .practice-table.reading-table thead th {
+    font-size: 0.55rem;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+  }
+  .practice-table.reading-table th:last-child,
+  .practice-table.reading-table td:last-child {
+    width: 40px;
+  }
+  .reading-kanji {
+    font-size: 0.85rem;
+  }
+  .reading-kana {
+    font-size: 0.72rem;
   }
 }
