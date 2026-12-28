@@ -203,7 +203,11 @@
         word.pastKanji,
         word.pastKana,
         word.futureKanji,
-        word.futureKana
+        word.futureKana,
+        word.teKanji,
+        word.teKana,
+        word.potentialKanji,
+        word.potentialKana
       ]
         .filter(Boolean)
         .join(" ")
@@ -272,7 +276,9 @@
 
   function revealFieldsForWord(word) {
     if (state.mode === "forward") {
-      return ["baseKanji", "baseKana", "presentKanji", "presentKana", "pastKanji"].filter((f) => word[f]);
+      return ["baseKanji", "baseKana", "presentKanji", "presentKana", "pastKanji", "teKanji", "potentialKanji"].filter(
+        (f) => word[f]
+      );
     }
     return ["english", "hindi"].filter((f) => word[f]);
   }
@@ -376,6 +382,8 @@
           <th>Present</th>
           <th>Past</th>
           <th>Future</th>
+          <th>Te-form</th>
+          <th>Potential</th>
           <th>Actions</th>
         </tr>
       `;
@@ -389,6 +397,8 @@
           <th>Present (Kanji)</th>
           <th>Present (Kana)</th>
           <th>Past (Kanji)</th>
+          <th>Te-form (Kanji)</th>
+          <th>Potential (Kanji)</th>
           <th>Actions</th>
         </tr>
       `;
@@ -405,7 +415,7 @@
     }
 
     if (words.length === 0) {
-      const colSpan = reading ? 7 : state.mode === "forward" ? 8 : 5;
+      const colSpan = reading ? 9 : state.mode === "forward" ? 10 : 5;
       let message = `No words match your current filter in <strong>JLPT ${state.level}</strong>.`;
       if (state.level === BOOKMARKS_TAB) {
         message = state.bookmarks.length
@@ -451,6 +461,8 @@
               ${renderReadingCell(word.presentKanji, word.presentKana)}
               ${renderReadingCell(word.pastKanji, word.pastKana)}
               ${renderReadingCell(word.futureKanji, word.futureKana)}
+              ${renderReadingCell(word.teKanji, word.teKana)}
+              ${renderReadingCell(word.potentialKanji, word.potentialKana)}
               <td>
                 <div class="row-actions">
                   <button class="icon-btn" data-action="speak" data-text="${word.presentKanji}" title="Listen">🔊</button>
@@ -473,6 +485,8 @@
               ${renderInputCell(word.id, "presentKanji", word.presentKanji, "Kanji...", false)}
               ${renderInputCell(word.id, "presentKana", word.presentKana, "Kana...", true)}
               ${renderInputCell(word.id, "pastKanji", word.pastKanji, "Kanji...", false)}
+              ${renderInputCell(word.id, "teKanji", word.teKanji, "Kanji...", false)}
+              ${renderInputCell(word.id, "potentialKanji", word.potentialKanji, "Kanji...", false)}
               <td>
                 <div class="row-actions">
                   <button class="icon-btn" data-action="speak" data-text="${word.presentKanji}" title="Listen">🔊</button>
@@ -489,7 +503,11 @@
             ${renderNumberCell(word, rowNum)}
             <td>
               <div class="word-jp-main">${word.baseKanji}</div>
-              ${word.pastKanji ? `<div class="word-jp-kana">Present: ${word.presentKanji} · Past: ${word.pastKanji} · Future: ${word.futureKanji}</div>` : ""}
+              ${word.pastKanji
+                ? `<div class="word-jp-kana">Present: ${word.presentKanji} · Past: ${word.pastKanji} · Future: ${word.futureKanji}${
+                    word.teKanji ? ` · Te: ${word.teKanji}` : ""
+                  }${word.potentialKanji ? ` · Potential: ${word.potentialKanji}` : ""}</div>`
+                : ""}
               ${renderBadges(word)}
             </td>
             ${renderInputCell(word.id, "english", word.english, "English meaning...", false)}
