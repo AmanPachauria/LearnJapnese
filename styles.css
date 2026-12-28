@@ -39,7 +39,7 @@ body {
 .app-header {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
-  padding: 16px 0;
+  padding: 6px 0;
 }
 
 .header-inner {
@@ -47,13 +47,13 @@ body {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 8px;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
 }
 
 .brand-badge {
@@ -63,21 +63,21 @@ body {
   background: var(--accent);
   color: #fff;
   font-weight: 700;
-  font-size: 1rem;
-  padding: 8px 12px;
-  border-radius: 10px;
+  font-size: 0.85rem;
+  padding: 4px 8px;
+  border-radius: 8px;
   letter-spacing: 0.05em;
 }
 
 .brand h1 {
   margin: 0;
-  font-size: 1.25rem;
+  font-size: 1.05rem;
   font-weight: 700;
 }
 
 .subtitle {
   margin: 2px 0 0;
-  font-size: 0.85rem;
+  font-size: 0.75rem;
   color: var(--text-muted);
 }
 
@@ -85,7 +85,7 @@ body {
 .mode-switch {
   display: inline-flex;
   background: var(--bg);
-  padding: 4px;
+  padding: 2px;
   border-radius: 10px;
   border: 1px solid var(--border);
 }
@@ -93,7 +93,7 @@ body {
 .mode-btn {
   border: none;
   background: transparent;
-  padding: 8px 14px;
+  padding: 5px 10px;
   border-radius: 7px;
   font-size: 0.85rem;
   font-weight: 600;
@@ -112,8 +112,8 @@ body {
 .level-tabs {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin-top: 20px;
+  gap: 6px;
+  margin-top: 8px;
 }
 
 .tab-btn {
@@ -121,9 +121,11 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 14px 12px;
+  gap: 0;
+  padding: 4px 6px;
+  white-space: nowrap;
   background: var(--surface);
-  border: 2px solid var(--border);
+  border: 1px solid var(--border);
   border-radius: var(--radius);
   cursor: pointer;
   transition: all 0.15s ease;
@@ -140,7 +142,7 @@ body {
 }
 
 .tab-title {
-  font-size: 1.05rem;
+  font-size: 0.88rem;
   font-weight: 700;
   color: var(--text);
 }
@@ -150,19 +152,19 @@ body {
 }
 
 .tab-sub {
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   color: var(--text-muted);
-  margin-top: 2px;
 }
 
 /* Info Banner */
 .info-banner {
-  margin-top: 16px;
-  padding: 12px 16px;
+  margin-top: 8px;
+  padding: 4px 10px;
   background: #fffbeb;
   border: 1px solid #fde68a;
-  border-radius: 10px;
-  font-size: 0.86rem;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  line-height: 1.35;
   color: #78350f;
 }
 
@@ -178,8 +180,8 @@ body {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  margin-top: 16px;
+  gap: 6px;
+  margin-top: 8px;
 }
 
 .controls-left,
@@ -187,16 +189,16 @@ body {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 6px;
 }
 
 .search-input,
 .select-input {
-  padding: 9px 12px;
+  padding: 5px 8px;
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 7px;
   background: var(--surface);
-  font-size: 0.88rem;
+  font-size: 0.8rem;
   color: var(--text);
 }
 
@@ -212,8 +214,8 @@ body {
   font-weight: 500;
   background: var(--surface);
   border: 1px solid var(--border);
-  padding: 8px 12px;
-  border-radius: 8px;
+  padding: 4px 8px;
+  border-radius: 7px;
   cursor: pointer;
   user-select: none;
 }
@@ -221,8 +223,8 @@ body {
 .score-pill {
   font-size: 0.85rem;
   font-weight: 600;
-  padding: 8px 12px;
-  border-radius: 8px;
+  padding: 4px 8px;
+  border-radius: 7px;
   background: var(--surface);
   border: 1px solid var(--border);
 }
@@ -230,7 +232,7 @@ body {
 /* Buttons */
 .btn {
   border: none;
-  padding: 9px 14px;
+  padding: 5px 10px;
   border-radius: 8px;
   font-size: 0.85rem;
   font-weight: 600;
@@ -269,7 +271,7 @@ body {
 
 /* Table Card */
 .table-card {
-  margin-top: 16px;
+  margin-top: 8px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -278,18 +280,18 @@ body {
 }
 
 .table-scroll {
-  overflow-x: auto;
+  overflow: visible;
 }
 
 .practice-table {
   width: 100%;
   border-collapse: collapse;
-  min-width: 1080px;
+  table-layout: fixed;
 }
 
 .practice-table th,
 .practice-table td {
-  padding: 10px 10px;
+  padding: 6px 4px;
   border-bottom: 1px solid var(--border);
   text-align: left;
   vertical-align: top;
@@ -297,7 +299,8 @@ body {
 
 .practice-table thead th {
   background: var(--surface-alt);
-  font-size: 0.78rem;
+  font-size: 0.66rem;
+  white-space: normal;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.03em;
@@ -312,7 +315,7 @@ body {
 }
 
 .col-number {
-  width: 48px;
+  width: 36px;
   text-align: center !important;
 }
 
@@ -322,19 +325,20 @@ body {
   font-size: 0.9rem;
   color: var(--text-muted);
   vertical-align: middle !important;
-  min-width: 48px;
 }
 
 .word-hindi {
   font-family: "Noto Sans Devanagari", sans-serif;
-  font-size: 1rem;
+  font-size: 0.88rem;
   font-weight: 600;
+  overflow-wrap: anywhere;
 }
 
 .word-english {
-  font-size: 0.9rem;
+  font-size: 0.78rem;
   font-weight: 600;
   color: var(--text);
+  overflow-wrap: anywhere;
 }
 
 .word-jp-main {
@@ -363,8 +367,8 @@ body {
 /* Practice Inputs */
 .cell-input {
   width: 100%;
-  min-width: 120px;
-  padding: 7px 9px;
+  min-width: 0;
+  padding: 5px 4px;
   border: 1.5px solid var(--border);
   border-radius: 7px;
   font-size: 0.9rem;
@@ -404,18 +408,28 @@ body {
 }
 
 /* Row Actions */
+.practice-table th:nth-child(2),
+.practice-table td:nth-child(2) {
+  width: 18%;
+}
+
+.practice-table th:last-child,
+.practice-table td:last-child {
+  width: 78px;
+}
+
 .row-actions {
   display: flex;
-  gap: 5px;
-  white-space: nowrap;
+  flex-wrap: wrap;
+  gap: 3px;
 }
 
 .icon-btn {
   border: 1px solid var(--border);
   background: var(--surface);
   border-radius: 6px;
-  padding: 5px 8px;
-  font-size: 0.78rem;
+  padding: 4px 5px;
+  font-size: 0.72rem;
   font-weight: 600;
   cursor: pointer;
   color: var(--text);
@@ -473,7 +487,7 @@ body {
 
 @media (max-width: 768px) {
   .level-tabs {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr);
   }
   .search-input {
     width: 100%;

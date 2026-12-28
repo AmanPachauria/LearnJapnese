@@ -227,7 +227,7 @@
           <tr data-word-id="${word.id}">
             <td class="row-number">${rowNum}</td>
             <td>
-              <div class="word-jp-main">${word.baseKanji} <span class="word-jp-kana">(${word.baseKana})</span></div>
+              <div class="word-jp-main">${word.baseKanji}</div>
               ${word.pastKanji ? `<div class="word-jp-kana">Present: ${word.presentKanji} · Past: ${word.pastKanji} · Future: ${word.futureKanji}</div>` : ""}
               <span class="pos-badge">${word.pos}</span>
             </td>
