@@ -10,7 +10,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=29" />
 </head>
 <body>
   <header class="app-header">
@@ -57,10 +57,14 @@
         <span class="tab-title">Bookmarks</span>
         <span class="tab-sub">0 saved words</span>
       </button>
+      <button class="tab-btn tab-daily" role="tab" aria-selected="false" data-level="daily">
+        <span class="tab-title">Kanji</span>
+        <span class="tab-sub">Common kanji</span>
+      </button>
     </nav>
 
     <!-- Grammar Tip Banner -->
-    <div class="info-banner">
+    <div class="info-banner" id="info-banner">
       <strong>Tip:</strong> Present and Future use the same form. Future adds <code>明日</code> (tomorrow); nouns use <code>〜になります</code>. Verbs and い/な-adjectives include te-form; verbs also show potential (〜られる / 〜れる). Words with no form show “—”. In reverse mode, type Hindi as Hinglish (<code>khana</code> → <code>खाना</code>).
     </div>
 
@@ -104,8 +108,13 @@
       </div>
     </section>
 
+    <!-- Common kanji test -->
+    <section class="daily-card" id="daily-card" hidden>
+      <div class="daily-scroll" id="daily-scroll"></div>
+    </section>
+
     <!-- Practice Table -->
-    <section class="table-card">
+    <section class="table-card" id="table-card">
       <div class="table-scroll">
         <table class="practice-table" id="practice-table">
           <thead id="table-head"></thead>
@@ -125,7 +134,7 @@
   <footer class="app-footer">
     <div class="container">
       <p>Tip: Click the <strong>🔊</strong> button on any row to hear Japanese pronunciation, or the bookmark icon to save a word for later. Your progress and bookmarks are saved locally in your browser.</p>
-      <p>Word lists: <a href="https://github.com/jamsinclair/open-anki-jlpt-decks">open-anki-jlpt-decks</a> (from tanos.co.uk). Parts of speech: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a>, EDRDG. Word order (most used first): <a href="https://github.com/naist-nlp/tubelex">TUBELEX</a> YouTube speech frequencies.</p>
+      <p>Word lists: <a href="https://github.com/jamsinclair/open-anki-jlpt-decks">open-anki-jlpt-decks</a> (from tanos.co.uk). Parts of speech: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a>, EDRDG. Word order (most used first): <a href="https://github.com/naist-nlp/tubelex">TUBELEX</a> YouTube speech frequencies. Kanji order: <a href="https://github.com/davidluzgouveia/kanji-data">kanji-data</a> (KANJIDIC2, tanos.co.uk).</p>
     </div>
   </footer>
 
@@ -136,6 +145,8 @@
   <script src="data-n4.js?v=9"></script>
   <script src="data-n3.js?v=9"></script>
   <script src="data-n2.js?v=9"></script>
-  <script src="app.js?v=23"></script>
+  <script src="kanji-order.js?v=4"></script>
+  <script src="daily.js?v=12"></script>
+  <script src="app.js?v=49"></script>
 </body>
 </html>
