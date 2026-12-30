@@ -2,6 +2,8 @@
   const STORAGE_KEY = "nihongo_table_answers_v2";
   const BOOKMARKS_KEY = "nihongo_table_bookmarks_v1";
   const BOOKMARKS_TAB = "bookmarks";
+  const DAILY_TAB = "daily";
+  const DEFAULT_TIP = document.getElementById("info-banner").innerHTML;
 
   const wordsById = new Map();
   Object.values(window.JLPT_DATA).forEach((list) => {
@@ -37,6 +39,28 @@
   const nextPageBtn = document.getElementById("next-page-btn");
   const bookmarkViewBtn = document.getElementById("bookmark-view-btn");
   const romajiLabel = romajiToggle.closest(".toggle-label");
+  const infoBanner = document.getElementById("info-banner");
+  const tableCard = document.getElementById("table-card");
+  const dailyCard = document.getElementById("daily-card");
+  const dailyScroll = document.getElementById("daily-scroll");
+  const modeSwitch = document.querySelector(".mode-switch");
+
+  const KANJI_TEST_KEY = "nihongo_kanji_test_v1";
+  const KANJI_PAGE_KEY = "nihongo_kanji_page_v1";
+  const KANJI_PAGE_SIZE = 5;
+  let commonKanji = null;
+  let commonKanjiCols = 0;
+  let kanjiPage = loadKanjiPage();
+  let kanjiTestMode = "toEnglish"; // "toEnglish" | "toJapanese"
+  const kanjiTestShown = new Set(); // "kanji:一" or "word:一:n5-62" entries whose kana and meaning are visible
+  const kanjiTestWords = new Map();
+  const kanjiTestAnswers = (() => {
+    try {
+      return JSON.parse(localStorage.getItem(KANJI_TEST_KEY) || "{}") || {};
+    } catch {
+      return {};
+    }
+  })();
 
   function updateTabCounts() {
     tabButtons.forEach((btn) => {
@@ -45,6 +69,12 @@
         const count = state.bookmarks.length;
         const sub = btn.querySelector(".tab-sub");
         if (sub) sub.textContent = `${count} saved ${count === 1 ? "word" : "words"}`;
+        return;
+      }
+      if (lvl === DAILY_TAB) {
+        const sub = btn.querySelector(".tab-sub");
+        if (!commonKanji) commonKanji = window.DailyPractice.getCommonKanji(3);
+        if (sub) sub.textContent = `${commonKanji.length} common kanji`;
         return;
       }
       const list = window.JLPT_DATA[lvl] || [];
@@ -335,7 +365,250 @@
     });
   }
 
+  function isDailyTab() {
+    return state.level === DAILY_TAB;
+  }
+
+  function saveKanjiTestAnswers() {
+    try {
+      localStorage.setItem(KANJI_TEST_KEY, JSON.stringify(kanjiTestAnswers));
+    } catch {
+      // Ignore storage quota errors
+    }
+  }
+
+  function loadKanjiPage() {
+    const saved = Number(localStorage.getItem(KANJI_PAGE_KEY));
+    return Number.isInteger(saved) && saved >= 0 ? saved : 0;
+  }
+
+  function kanjiPageCount() {
+    return Math.max(1, Math.ceil((commonKanji ? commonKanji.length : 0) / KANJI_PAGE_SIZE));
+  }
+
+  function currentKanjiPage() {
+    if (!commonKanji) return [];
+    const page = Math.min(kanjiPage, kanjiPageCount() - 1);
+    const start = page * KANJI_PAGE_SIZE;
+    return commonKanji.slice(start, start + KANJI_PAGE_SIZE);
+  }
+
+  function saveKanjiPage() {
+    try {
+      localStorage.setItem(KANJI_PAGE_KEY, String(kanjiPage));
+    } catch {
+      // Ignore storage quota errors
+    }
+  }
+
+  function isKanjiTestCorrect(word, value, mode = kanjiTestMode) {
+    if (mode === "toEnglish") return window.DailyPractice.isEnglishMatch(word, value);
+    const typed = normalizeJapanese(value);
+    return [word.japanese, ...word.readings].some((form) => normalizeJapanese(form) === typed);
+  }
+
+  function kanjiTestClass(word, value) {
+    if (!value.trim()) return "";
+    return isKanjiTestCorrect(word, value) ? " correct" : " incorrect";
+  }
+
+  function splitSenses(text) {
+    return String(text || "")
+      .split(/\s*[;,/]\s*/)
+      .map((part) => part.replace(/\s+/g, " ").trim())
+      .filter(Boolean);
+  }
+
+  function formatSenses(text) {
+    const parts = splitSenses(text);
+    if (!parts.length) return escapeHtml(text || "");
+    return parts.map((part) => `<span class="kt-sense">${escapeHtml(part)}</span>`).join('<span class="kt-sep">, </span>');
+  }
+
+  function kanjiReadingList(readings) {
+    return String(readings || "")
+      .replace(/[()]/g, "")
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean);
+  }
+
+  function formatKanjiReadings(readings) {
+    const parts = kanjiReadingList(readings);
+    if (!parts.length) return "";
+    return parts.map((part) => `<span class="kt-sense">${escapeHtml(part)}</span>`).join('<span class="kt-sep">・</span>');
+  }
+
+  function wordKanaList(word) {
+    return [...new Set([word.kana, ...(word.readings || [])].filter(Boolean))];
+  }
+
+  function formatWordKana(word) {
+    const parts = wordKanaList(word);
+    if (!parts.length) return "";
+    return parts.map((part) => `<span class="kt-sense">${escapeHtml(part)}</span>`).join('<span class="kt-sep">・</span>');
+  }
+
+  function renderKanjiTestCell(item, num) {
+    const toEnglish = kanjiTestMode === "toEnglish";
+    const rows = item.words
+      .map((word) => {
+        const key = `${kanjiTestMode}:${item.kanji}:${word.id}`;
+        kanjiTestWords.set(key, word);
+        const value = kanjiTestAnswers[key] || "";
+        const prompt = toEnglish ? escapeHtml(word.japanese) : formatSenses(word.english);
+        const answer = toEnglish ? formatSenses(word.english) : escapeHtml(word.japanese);
+        const from = toEnglish ? "ja" : "en";
+        const to = toEnglish ? "en" : "ja";
+        const wordShown = kanjiTestShown.has(`word:${item.kanji}:${word.id}`);
+        const promptLabel = toEnglish ? word.japanese : splitSenses(word.english).join(", ");
+        return `<div class="kt-word${wordShown ? " revealed" : ""}"><div class="kt-line"><div class="kt-prompt" lang="${from}">${prompt}</div><div class="kt-actions">${toEnglish ? renderKanjiListen(word.japanese, word.kana) : ""}${renderKanjiShow(`word:${item.kanji}:${word.id}`, wordShown, word.japanese)}</div></div><input type="text" class="cell-input kt-input${kanjiTestClass(word, value)}" data-key="${key}" lang="${to}" value="${escapeHtml(value)}" placeholder="${toEnglish ? "English meaning" : "Japanese"}" aria-label="${toEnglish ? "English meaning of" : "Japanese for"} ${escapeHtml(promptLabel)}" autocomplete="off" spellcheck="false" /><div class="kt-answer">${toEnglish ? "" : renderKanjiListen(word.japanese, wordKanaList(word).join("、"))}<span class="kt-kana" lang="ja">${formatWordKana(word)}</span><span class="kt-answer-en" lang="${to}">${answer}</span><span class="kt-hindi" lang="hi">${formatSenses(word.hindi)}</span></div></div>`;
+      })
+      .join("");
+    const shown = kanjiTestShown.has(`kanji:${item.kanji}`);
+    const spokenReadings = kanjiReadingList(item.readings).join("、");
+    return `<td><div class="kt-card${shown ? " revealed" : ""}"><div class="kt-head"><span class="common-kanji-num">${num}</span><div class="kt-kanji" lang="ja">${escapeHtml(item.kanji)}</div><div class="kt-kanji-info"><div class="kt-kana" lang="ja">${formatKanjiReadings(item.readings)}</div><div class="kt-meaning">${formatSenses(item.meaning)}</div></div><div class="kt-actions">${renderKanjiListen(item.kanji, spokenReadings || item.kanji)}${renderKanjiShow(`kanji:${item.kanji}`, shown, item.kanji)}</div></div><div class="kt-words">${rows}</div></div></td>`;
+  }
+
+  function renderKanjiShow(key, shown, label) {
+    return `<button type="button" class="kt-show" data-daily-action="kt-show" data-show-key="${escapeHtml(key)}" aria-pressed="${shown}" aria-label="${shown ? "Hide" : "Show"} kana and meaning of ${escapeHtml(label)}">${shown ? "Hide" : "Show"}</button>`;
+  }
+
+  function renderKanjiListen(label, speech) {
+    return `<button type="button" class="kt-listen" data-daily-action="speak" data-text="${escapeHtml(speech || label)}" title="Listen" aria-label="Listen to ${escapeHtml(label)}"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z"/><path class="kt-wave" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button>`;
+  }
+
+  // Five kanji per row on wide screens, fewer on narrow ones.
+  function renderCommonKanjiRows(force = false) {
+    const table = dailyScroll.querySelector(".common-kanji-table");
+    if (!table) return;
+    const body = table.tBodies[0];
+    const width = dailyScroll.clientWidth;
+    const cols = width >= 1180 ? 5 : width >= 900 ? 4 : width >= 620 ? 3 : width >= 420 ? 2 : 1;
+    if (!force && cols === commonKanjiCols && body.rows.length) return;
+    commonKanjiCols = cols;
+    table.classList.toggle("to-japanese", kanjiTestMode === "toJapanese");
+    const items = currentKanjiPage();
+    const start = Math.min(kanjiPage, kanjiPageCount() - 1) * KANJI_PAGE_SIZE;
+    let html = "";
+    for (let i = 0; i < items.length; i += cols) {
+      html += "<tr>";
+      for (let c = 0; c < cols; c += 1) {
+        const item = items[i + c];
+        html += item ? renderKanjiTestCell(item, start + i + c + 1) : '<td class="empty"></td>';
+      }
+      html += "</tr>";
+    }
+    body.innerHTML = html;
+    syncKanjiPager();
+  }
+
+  function allKanjiShown() {
+    const items = currentKanjiPage();
+    return (
+      items.length > 0 &&
+      items.every((item) => kanjiTestShown.has(`kanji:${item.kanji}`) && item.words.every((w) => kanjiTestShown.has(`word:${item.kanji}:${w.id}`)))
+    );
+  }
+
+  function syncKanjiPager() {
+    const pager = dailyScroll.querySelector(".kt-pager");
+    if (!pager || !commonKanji) return;
+    const pages = kanjiPageCount();
+    kanjiPage = Math.min(Math.max(0, kanjiPage), pages - 1);
+    const start = kanjiPage * KANJI_PAGE_SIZE + 1;
+    const end = Math.min(commonKanji.length, start + KANJI_PAGE_SIZE - 1);
+    pager.querySelector(".kt-pager-info").textContent = `${start}–${end} of ${commonKanji.length}`;
+    pager.querySelector('[data-dir="-1"]').disabled = kanjiPage === 0;
+    pager.querySelector('[data-dir="1"]').disabled = kanjiPage >= pages - 1;
+  }
+
+  function goKanjiPage(nextPage) {
+    const pages = kanjiPageCount();
+    const page = Math.min(Math.max(0, nextPage), pages - 1);
+    if (page === kanjiPage && dailyScroll.querySelector(".common-kanji-table tbody")?.rows.length) return;
+    kanjiPage = page;
+    saveKanjiPage();
+    renderCommonKanjiRows(true);
+    syncKanjiShowAll();
+    dailyScroll.scrollTop = 0;
+  }
+
+  function syncKanjiShowAll() {
+    const btn = dailyScroll.querySelector('[data-daily-action="kt-reveal"]');
+    if (!btn) return;
+    const all = allKanjiShown();
+    btn.setAttribute("aria-pressed", String(all));
+    btn.textContent = `${all ? "Hide" : "Show"} all`;
+  }
+
+  function renderKanjiTestSection() {
+    const modeBtn = (mode, label) =>
+      `<button type="button" class="kt-mode${kanjiTestMode === mode ? " active" : ""}" data-daily-action="kt-mode" data-kt-mode="${mode}" aria-pressed="${kanjiTestMode === mode}">${label}</button>`;
+    return `
+      <section class="daily-section">
+        <div class="kt-toolbar">
+          <h3><span class="kt-title-jp" lang="ja">漢字</span> ${commonKanji.length} common kanji <span class="common-kanji-note">· simplest first</span></h3>
+          <div class="kt-controls">
+            <div class="kt-switch" role="group" aria-label="Test direction">
+              ${modeBtn("toEnglish", "Kanji → English")}
+              ${modeBtn("toJapanese", "English → Kanji")}
+            </div>
+            <button type="button" class="kt-all" data-daily-action="kt-reveal" aria-pressed="${allKanjiShown()}">${allKanjiShown() ? "Hide" : "Show"} all</button>
+          </div>
+        </div>
+        <table class="common-kanji-table" aria-label="${commonKanji.length} common kanji"><tbody></tbody></table>
+        <div class="kt-pager">
+          <button type="button" class="kt-page-btn" data-daily-action="kt-page" data-dir="-1">← Previous</button>
+          <span class="kt-pager-info"></span>
+          <button type="button" class="kt-page-btn kt-page-next" data-daily-action="kt-page" data-dir="1">Next →</button>
+        </div>
+      </section>
+    `;
+  }
+
+  function updateKanjiTestInput(input, done = false) {
+    const key = input.dataset.key;
+    const word = kanjiTestWords.get(key);
+    if (!word) return;
+    const mode = key.split(":")[0];
+    const correct = Boolean(input.value.trim()) && isKanjiTestCorrect(word, input.value, mode);
+    // A correct kana answer turns into its kanji spelling once the user moves on.
+    if (done && correct && mode === "toJapanese") input.value = word.japanese;
+    input.classList.remove("correct", "incorrect");
+    if (input.value.trim()) {
+      input.classList.add(correct ? "correct" : "incorrect");
+      kanjiTestAnswers[key] = input.value;
+    } else {
+      delete kanjiTestAnswers[key];
+    }
+    saveKanjiTestAnswers();
+  }
+
+  function renderDaily() {
+    document.body.classList.add("daily-mode");
+    dailyCard.hidden = false;
+    tableCard.hidden = true;
+    modeSwitch.hidden = true;
+    infoBanner.innerHTML = "<strong>Kanji:</strong> Five cards at a time. Type each answer, then press Enter for the next box. Use <strong>Show</strong> to see kana and meaning, and <strong>Next</strong> for the next five. In English → Kanji you can type romaji.";
+
+    if (!commonKanji) commonKanji = window.DailyPractice.getCommonKanji(3);
+    kanjiPage = Math.min(kanjiPage, kanjiPageCount() - 1);
+
+    dailyScroll.innerHTML = renderKanjiTestSection();
+    renderCommonKanjiRows();
+  }
+
   function renderTable() {
+    if (isDailyTab()) {
+      renderDaily();
+      return;
+    }
+    document.body.classList.remove("daily-mode");
+    dailyCard.hidden = true;
+    tableCard.hidden = false;
+    modeSwitch.hidden = false;
+    infoBanner.innerHTML = DEFAULT_TIP;
     renderTableRows();
     if (!syncingPageSize) syncPageSizeToWindow();
   }
@@ -867,10 +1140,80 @@
     syncPageSizeToWindow();
   });
 
+  dailyScroll.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-daily-action]");
+    if (!btn) return;
+    const action = btn.dataset.dailyAction;
+    const shown = btn.getAttribute("aria-pressed") !== "true";
+    if (action === "speak") {
+      speakJapanese(btn.dataset.text);
+    } else if (action === "kt-mode") {
+      kanjiTestMode = btn.dataset.ktMode;
+      dailyScroll.querySelectorAll(".kt-mode").forEach((b) => {
+        b.classList.toggle("active", b === btn);
+        b.setAttribute("aria-pressed", String(b === btn));
+      });
+      renderCommonKanjiRows(true);
+    } else if (action === "kt-show") {
+      const key = btn.dataset.showKey;
+      if (shown) kanjiTestShown.add(key);
+      else kanjiTestShown.delete(key);
+      btn.closest(key.startsWith("kanji:") ? ".kt-card" : ".kt-word").classList.toggle("revealed", shown);
+      btn.setAttribute("aria-pressed", String(shown));
+      btn.textContent = shown ? "Hide" : "Show";
+      syncKanjiShowAll();
+    } else if (action === "kt-reveal") {
+      currentKanjiPage().forEach((item) => {
+        [`kanji:${item.kanji}`, ...item.words.map((w) => `word:${item.kanji}:${w.id}`)].forEach((key) =>
+          shown ? kanjiTestShown.add(key) : kanjiTestShown.delete(key)
+        );
+      });
+      renderCommonKanjiRows(true);
+      syncKanjiShowAll();
+    } else if (action === "kt-page") {
+      goKanjiPage(kanjiPage + Number(btn.dataset.dir));
+    }
+  });
+
+  dailyScroll.addEventListener("input", (e) => {
+    const input = e.target;
+    if (!input.classList.contains("kt-input")) return;
+    if (kanjiTestMode === "toJapanese" && state.romajiEnabled && !e.isComposing && window.RomajiHelper) {
+      const converted = window.RomajiHelper.toHiragana(input.value);
+      if (converted !== input.value) input.value = converted;
+    }
+    updateKanjiTestInput(input);
+  });
+
+  dailyScroll.addEventListener("focusout", (e) => {
+    if (e.target.classList && e.target.classList.contains("kt-input") && e.target.value.trim()) {
+      updateKanjiTestInput(e.target, true);
+    }
+  });
+
+  dailyScroll.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" || e.isComposing || !e.target.classList.contains("kt-input")) return;
+    e.preventDefault();
+    updateKanjiTestInput(e.target, true);
+    const inputs = Array.from(dailyScroll.querySelectorAll(".kt-input"));
+    const idx = inputs.indexOf(e.target);
+    const next = inputs.slice(idx + 1).find((el) => !el.value.trim()) || inputs[idx + 1];
+    if (next) {
+      next.focus({ preventScroll: true });
+      next.scrollIntoView({ block: "nearest" });
+    }
+  });
+
   let resizeTimer = 0;
   window.addEventListener("resize", () => {
     window.clearTimeout(resizeTimer);
-    resizeTimer = window.setTimeout(() => renderTable(), 80);
+    resizeTimer = window.setTimeout(() => {
+      if (isDailyTab()) {
+        renderCommonKanjiRows();
+        return;
+      }
+      renderTable();
+    }, 80);
   });
 
   if (document.fonts && document.fonts.ready) {
