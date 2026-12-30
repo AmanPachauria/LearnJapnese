@@ -1161,6 +1161,8 @@
       btn.closest(key.startsWith("kanji:") ? ".kt-card" : ".kt-word").classList.toggle("revealed", shown);
       btn.setAttribute("aria-pressed", String(shown));
       btn.textContent = shown ? "Hide" : "Show";
+      const label = btn.getAttribute("aria-label") || "";
+      btn.setAttribute("aria-label", label.replace(/^(Show|Hide)/, shown ? "Hide" : "Show"));
       syncKanjiShowAll();
     } else if (action === "kt-reveal") {
       currentKanjiPage().forEach((item) => {
