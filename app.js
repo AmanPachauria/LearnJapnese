@@ -303,6 +303,18 @@
     `;
   }
 
+  function renderClearRowButton() {
+    return `
+      <button
+        type="button"
+        class="icon-btn"
+        data-action="clear-row"
+        title="Clear this word's fields"
+        aria-label="Clear this word's fields"
+      >Clear</button>
+    `;
+  }
+
   function setRevealButton(row, shown) {
     const btn = row.querySelector('[data-action="toggle-reveal-row"]');
     if (!btn) return;
@@ -491,6 +503,7 @@
                 <div class="row-actions">
                   <button class="icon-btn" data-action="speak" data-text="${word.presentKanji}" title="Listen">🔊</button>
                   ${renderRevealButton(word)}
+                  ${renderClearRowButton()}
                 </div>
               </td>
             </tr>
@@ -516,6 +529,7 @@
               <div class="row-actions">
                 <button class="icon-btn" data-action="speak" data-text="${word.presentKanji}" title="Listen">🔊</button>
                 ${renderRevealButton(word)}
+                ${renderClearRowButton()}
               </div>
             </td>
           </tr>
@@ -675,6 +689,28 @@
     else revealRow(row);
   }
 
+  function clearRow(row) {
+    row.querySelectorAll(".cell-input").forEach((input) => {
+      input.value = "";
+      input.classList.remove("correct", "incorrect");
+      hindiInputState.delete(input);
+      const key = getInputKey(input.dataset.wordId, input.dataset.field);
+      delete state.answers[key];
+      revealedHints.delete(revealKey(input.dataset.wordId, input.dataset.field));
+      const hint = row.querySelector(
+        `[data-hint-for="${input.dataset.wordId}:${input.dataset.field}"]`
+      );
+      if (hint) {
+        hint.textContent = "";
+        hint.classList.remove("revealed");
+      }
+    });
+    setRevealButton(row, false);
+    saveAnswers();
+    updateScore();
+    if (!syncingPageSize) syncPageSizeToWindow();
+  }
+
   // Event Listeners
   tabButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -798,6 +834,8 @@
       toggleRevealRow(row);
     } else if (action === "bookmark" && row) {
       toggleBookmark(row.dataset.wordId, btn);
+    } else if (action === "clear-row" && row) {
+      clearRow(row);
     }
   });
 
